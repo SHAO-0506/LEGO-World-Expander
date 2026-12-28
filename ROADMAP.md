@@ -4,7 +4,8 @@ The objective is to improve a reusable creative workflow, not to maximize piece 
 
 ## Current state
 
-- The [v0.7 prompt](WORLD-EXPANDER-PROMPT.md) compares reversible additions, transitions at the subject boundary and independent scenery. It adds visual review of object shapes, roof edges, stud placement and interiors, tracks donor constraints and specifies staged geometry, connection and stability checks.
+- The [v1.0 prompt](WORLD-EXPANDER-PROMPT.md) covers scale, visual review, donor inventories and staged geometry, connection and stability checks. Each design round ends with a choice: revise the model or produce building instructions.
+- [Hammerbrook](examples/hammerbrook/README.md) traces three revisions from a workshop to a furnished yard. The V3 guide is available in English and Simplified Chinese. Physical testing remains open.
 - Initial reference library: 19 indexed entries, including 12 local source models with stated file-level licenses.
 - [Tide Bay](examples/tide-bay/README.md) documents three iterations with combined renders, editable expansions and inventory ledgers. Physical testing remains open.
 

@@ -1,5 +1,7 @@
 # Tide Bay V2 • A softer roof and a place to unload
 
+**English** · [简体中文](README.zh-CN.md)
+
 [All versions and credits](../README.md) · [Combined view](overview.png) · [Editable expansion](expansion.mpd) · [Inventory](inventory.csv) · [Changes from V1](changes.csv)
 
 ![V2 expansion without the store](expansion.png)

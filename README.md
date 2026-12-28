@@ -1,54 +1,53 @@
 # LEGO World Expander
 
-Design an extension for a LEGO set you want to keep, using parts from a set you’re ready to take apart. The [English prompt, v0.7](WORLD-EXPANDER-PROMPT.md) guides an AI assistant through design options, optional digital modeling and revisions based on the parts left in the box.
+**English** · [简体中文](README.zh-CN.md)　|　[Design and Build Prompt v1.0](WORLD-EXPANDER-PROMPT.md)
 
-## Tide Bay • Old Fishing Harbour
+Keep one set intact. Take another apart. What could you build next door?
 
-![The completed Tide Bay scene with the Old Fishing Store, net loft, boat and shoreline planting](examples/tide-bay/v3/overview.png)
+## Hammerbrook · A waterwheel for the Medieval Blacksmith
 
-What can a Boutique Hotel become beside the Old Fishing Store? In this example, **21310 stays intact** and **10297 supplies the parts**. Follow one build through three revisions.
+**V3 building instructions**　[Download in English (PDF)](examples/hammerbrook/v3/instructions/Hammerbrook-V3-EN.pdf?raw=true) · [下载中文版（PDF）](examples/hammerbrook/v3/instructions/Hammerbrook-V3-ZH.pdf?raw=true) · [Preview step 55](examples/hammerbrook/v3/instructions/step-055-EN.png)
 
-| [V1 · Working harbour](examples/tide-bay/v1) | [V2 · Roof and dock facilities](examples/tide-bay/v2) | [V3 · Coastal planting](examples/tide-bay/v3) |
+![Hammerbrook V3: the workshop, stream and yard beside the original Medieval Blacksmith](examples/hammerbrook/v3/overall.png)
+
+The **21325 Medieval Blacksmith** stays intact. The walls and blue roofs of **31120 Medieval Castle** become a waterside workshop. A footbridge connects it to the forge. Out front, the smith has a place to stack firewood, lay down tools and stop for supper.
+
+**804 expansion pieces · 186 steps · 14 chapters · 199 pages per language.** The guide covers the expansion only. Start on page 5 for a new build, or turn to page 4 if you already have V2. The scene layout is on page 191 and the parts list starts on page 194.
+
+| V1 · Workshop | V2 · Stream and banks | V3 · Woodshed and yard |
 | --- | --- | --- |
-| ![Original harbour layout](examples/tide-bay/v1/expansion.png) | ![New roof, sorting shed and hoist](examples/tide-bay/v2/expansion.png) | ![Shoreline greenery](examples/tide-bay/v3/expansion.png) |
-| 508 parts | 737 parts | 832 parts |
+| ![First workshop and waterwheel](examples/hammerbrook/v1/mill.png) | ![Expanded watercourse and banks](examples/hammerbrook/v2/mill.png) | ![Woodshed, workbench and dining table](examples/hammerbrook/v3/yard.png) |
+| 537 pieces | 718 pieces | 804 pieces |
 
-[Compare all three versions, download the expansion models and inspect the inventory ledgers](examples/tide-bay/README.md)
+[Compare V1–V3 and get the models](examples/hammerbrook/README.md) · [Open the step-by-step LDraw file](examples/hammerbrook/v3/instructions/V3-steps.mpd)
 
-These previews use LDraw geometry. The example credits the community model of 21310 and documents conversion gaps, contact warnings and outstanding physical checks.
+> **Before you build:** This is a digital test build. Test-fit the window grilles, wheel and roof before pressing them into place. The finished structure has not been physically verified.
 
 ## Try it with your own sets
 
-1. Open [WORLD-EXPANDER-PROMPT.md](WORLD-EXPANDER-PROMPT.md) and give the full prompt to your assistant.
-2. Specify what to keep and what can be dismantled. Add photos, models or a parts inventory if available.
-3. Choose a concept. Request digital modeling explicitly when you want a model and renders.
-4. Review the result from several angles, check the parts ledger and choose what to improve.
+Give the full [English prompt v1.0](WORLD-EXPANDER-PROMPT.md) to an AI assistant. Name the set to keep and the parts you can use. Photos, digital models and an inventory help when you move from ideas to a model.
 
 ```text
-Keep: 21310 Old Fishing Store, including its opening back wall.
-Donor: 10297 Boutique Hotel, excluding spare parts.
-Goal: A working harbour with a rocky shoreline. Keep the tower visible.
-Start with concept planning. Wait for my selection before modeling.
+Keep: 21325 Medieval Blacksmith. Leave the building intact.
+Donor: One 31120 Medieval Castle, excluding spare parts.
+Goal: Show how the smith works and lives beside a stream.
+Start with design options. Wait for my choice before modeling.
 ```
 
-Version 0.7 adds a closer look at silhouettes, roof edges, exposed studs and interiors. The assistant checks those choices against actual model views and records what it could verify.
+Review the model from several angles and check the remaining parts. After each round, choose whether to revise the design or ask for building instructions. Modeling requires compatible tools, actual part geometry and inventory data.
 
-## Project files
+## Another build · Tide Bay
 
-- [Design and build prompt](WORLD-EXPANDER-PROMPT.md)
-- [Agent instructions](AGENTS.md)
-- [Building techniques and credits](MOC-reference-library/README.md)
-- [Tide Bay case study](examples/tide-bay/README.md)
-- [Roadmap and limitations](ROADMAP.md)
+[![Tide Bay V3: fishing harbour, net loft and planted shoreline](examples/tide-bay/v3/overview.png)](examples/tide-bay/README.md)
 
-This experimental workflow requires an AI assistant. Digital modeling also requires compatible tools, part geometry and inventory data. No physical build has been certified.
+The **21310 Old Fishing Store** keeps its opening back wall. Parts from **10297 Boutique Hotel** build a harbour, a sorting shed and a rocky shore. [Explore all three versions, models and inventories](examples/tide-bay/README.md).
 
-## Status and provenance
+## Resources and credits
 
-- Creativity and modular scene planning are the primary research goals; results vary with the AI model, input quality and tool availability.
-- Inventory checks in the case study use the theoretical regular donor set inventory, not physically counted bricks. Accurate rendering does not establish physical buildability.
-- Tools and research worth exploring: [LDraw Nova](https://github.com/anteloc/ldraw-nova), [BrickAgent](https://github.com/kulits/BrickAgent), [BrickWright](https://github.com/AvaLovelace1/brickwright), [BrickBuilderMCP](https://github.com/jonx/BrickBuilderMCP), and [LEGO from my bricks](https://github.com/elcodabra/lego-build-inventory). These are related projects, not all integrated dependencies.
-- Source data and contributors are credited in the reference library and case study. Third-party reference models remain under their own stated licenses. The original project content has no repository-wide license at this time; publication does not itself grant general reuse permissions.
+[Agent instructions](AGENTS.md) · [Building techniques and credits](MOC-reference-library/README.md) · [Roadmap and limitations](ROADMAP.md)
 
-LEGO is a trademark of the LEGO Group. This independent fan/research project is not sponsored, endorsed or affiliated with the LEGO Group.
+These examples use LDraw geometry and published donor inventories, not a physical count. Each case study credits the community model used in its renders and lists known limitations. Third-party files retain their own licenses. There is no repository-wide license for original content.
 
+Related projects: [LDraw Nova](https://github.com/anteloc/ldraw-nova), [BrickAgent](https://github.com/kulits/BrickAgent), [BrickWright](https://github.com/AvaLovelace1/brickwright), [BrickBuilderMCP](https://github.com/jonx/BrickBuilderMCP) and [LEGO from my bricks](https://github.com/elcodabra/lego-build-inventory). These are research references, not required dependencies.
+
+LEGO is a trademark of the LEGO Group. This independent fan project is not sponsored or endorsed by, or affiliated with, the LEGO Group.

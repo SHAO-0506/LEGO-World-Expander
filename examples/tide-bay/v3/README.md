@@ -1,5 +1,7 @@
 # Tide Bay V3 • Coastal planting
 
+**English** · [简体中文](README.zh-CN.md)
+
 [All versions and credits](../README.md) · [Combined view](overview.png) · [Editable expansion](expansion.mpd) · [Inventory](inventory.csv) · [Changes from V2](changes.csv)
 
 ![V3 expansion without the store](expansion.png)

@@ -1,8 +1,10 @@
 # Tide Bay • Old Fishing Harbour
 
+**English** · [简体中文](README.zh-CN.md)
+
 **Keep 21310 Old Fishing Store. Rebuild 10297 Boutique Hotel into a working waterfront.**
 
-This case study follows one [v0.7 design session](../../WORLD-EXPANDER-PROMPT.md) through three user decisions. Start with a harbour and a rocky coast, soften the warehouse roof and add working facilities, then plant the shoreline. Each version includes the entire expansion up to that point. Choose one MPD to open in an LDraw-compatible viewer. Loading all three together would duplicate parts.
+This case study follows one [v0.7 design session](https://github.com/SHAO-0506/LEGO-World-Expander/blob/3b8d9c3/WORLD-EXPANDER-PROMPT.md) through three user decisions. Start with a harbour and a rocky coast, soften the warehouse roof and add working facilities, then plant the shoreline. Each version includes the entire expansion up to that point. Choose one MPD to open in an LDraw-compatible viewer. Loading all three together would duplicate parts.
 
 | Version | Carried in | Removed | Installed | In use | Left | Share of donor |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |

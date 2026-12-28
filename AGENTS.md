@@ -13,7 +13,8 @@ When the user supplies a preserved main subject A and donor B/C/D, or asks for M
 7. On a full design delivery, reconcile the donor ledger. Compare reversible additions to the subject, environmental transitions, improvements to built modules and independent additions. Identify competition for key parts and recommend a scope or a stopping point. For a report-only or inventory-only request, stay within that scope.
 8. Use donor themes and techniques to generate options, then screen them against actual part shapes, colors and quantities. Record how donors complement one another and where they compete.
 9. For digital work, establish the subject baseline, test a small module, check references, geometry, connections and support in stages, repair and repeat applicable checks. Report unsupported, failed and skipped checks separately. Keep digital checks, physical simulation and real test builds distinct.
-10. Apply v0.7's design review to the silhouette, roof edges, stud placement and accessible interiors. Inspect actual model views, record corrections and limitations, and rerun affected checks after edits.
+10. Apply the v1.0 scale and design review to the silhouette, roof edges, stud placement and accessible interiors. Inspect actual model views, record corrections and limitations, and rerun affected checks after edits.
+11. After each delivered design round, ask whether to revise the design or create building instructions. Follow section 11 of the prompt for instructions. Internal drafts do not count as delivered rounds.
 
 The examples are evidence of exploratory tests, not mandatory themes or layouts. If the user is reviewing or editing the prompt itself, perform that task directly without generating an entire MOC proposal.
 

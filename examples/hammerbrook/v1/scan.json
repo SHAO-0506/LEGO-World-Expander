@@ -1,0 +1,5 @@
+{
+  "candidatePairs": 1955,
+  "suspects": [],
+  "method": "Proper edge/triangle crossings, 0.025 LDU cutoff. Open and coplanar meshes limit coverage. Intentional clip and stud contacts require review."
+}

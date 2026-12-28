@@ -1,0 +1,42 @@
+{
+  "candidatePairs": 2514,
+  "suspects": [
+    [
+      {
+        "part": "60592.dat",
+        "at": [
+          1000,
+          -328,
+          -140
+        ]
+      },
+      {
+        "part": "38320.dat",
+        "at": [
+          1000,
+          -328,
+          -150
+        ]
+      }
+    ],
+    [
+      {
+        "part": "60592.dat",
+        "at": [
+          960,
+          -328,
+          -140
+        ]
+      },
+      {
+        "part": "38320.dat",
+        "at": [
+          960,
+          -328,
+          -150
+        ]
+      }
+    ]
+  ],
+  "method": "Proper edge/triangle crossings, 0.025 LDU cutoff. Open and coplanar meshes limit coverage. Intentional clip and stud contacts require review."
+}
