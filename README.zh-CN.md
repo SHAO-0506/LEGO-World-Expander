@@ -42,6 +42,16 @@
 
 保留 **21310 老渔具店**和可开启的后墙，用 **10297 精品酒店**的零件搭出港口、分拣棚和岩岸。[查看潮汐湾三个版本的设计、模型和用件清单](examples/tide-bay/README.zh-CN.md)。
 
+## 溪桥烘焙屋 · 树屋的两面
+
+保留 **21318 树屋**，用 **10182 街角咖啡馆**的 1,066 件砖，在溪边搭一间烘焙屋。正面过桥就能到黄白雨篷下的取餐窗。转到背面，沿树屋楼梯下的石径走，绕过野餐桌，便是炉墙下的柴堆。
+
+| 正面 · 溪桥与取餐窗 | 背面 · 林间小径与柴堆 |
+| --- | --- |
+| [![溪桥烘焙屋 V3 正面，石桥连接溪岸和烘焙屋](examples/creek-bridge-bakery/v3/front.png)](examples/creek-bridge-bakery/v3/front.png) | [![溪桥烘焙屋 V3 背面，石径从树屋楼梯延伸到炉后](examples/creek-bridge-bakery/v3/rear.png)](examples/creek-bridge-bakery/v3/rear.png) |
+
+[查看 V3 近景、扩建模型与用件清单](examples/creek-bridge-bakery/README.zh-CN.md)
+
 ## 资料与署名
 
 [助手使用规则](AGENTS.md) · [拼搭技法参考库（65 条）](MOC-reference-library/README.zh-CN.md) · [研究计划和已知限制](ROADMAP.md)

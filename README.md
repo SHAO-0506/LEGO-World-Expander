@@ -42,6 +42,16 @@ Review the model from several angles and check the remaining parts. After each r
 
 The **21310 Old Fishing Store** keeps its opening back wall. Parts from **10297 Boutique Hotel** build a harbour, a sorting shed and a rocky shore. [Explore all three versions, models and inventories](examples/tide-bay/README.md).
 
+## Creek Bridge Bakery · Two sides of the Tree House
+
+Keep **21318 Tree House** intact and turn 1,066 pieces from **10182 Café Corner** into a bakery by the creek. Cross the bridge to the serving window under the striped awning. Around the back, a stone path leads from the tree house stairs past the picnic table to the woodpile behind the oven.
+
+| Front · Bridge and serving window | Rear · Woodland path and woodpile |
+| --- | --- |
+| [![Creek Bridge Bakery V3 from the front, with the stone bridge and striped awning](examples/creek-bridge-bakery/v3/front.png)](examples/creek-bridge-bakery/v3/front.png) | [![Creek Bridge Bakery V3 from the rear, with the path from the stairs to the bakery](examples/creek-bridge-bakery/v3/rear.png)](examples/creek-bridge-bakery/v3/rear.png) |
+
+[Explore the V3 details, expansion model and parts ledger](examples/creek-bridge-bakery/README.md)
+
 ## Resources and credits
 
 [Agent instructions](AGENTS.md) · [MOC reference library (65 entries)](MOC-reference-library/README.md) · [Roadmap and limitations](ROADMAP.md)
