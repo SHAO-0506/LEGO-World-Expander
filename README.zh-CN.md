@@ -44,7 +44,7 @@
 
 ## 资料与署名
 
-[助手使用规则](AGENTS.md) · [拼搭技法与来源](MOC-reference-library/README.md) · [研究计划和已知限制](ROADMAP.md)
+[助手使用规则](AGENTS.md) · [拼搭技法参考库（65 条）](MOC-reference-library/README.zh-CN.md) · [研究计划和已知限制](ROADMAP.md)
 
 案例使用 LDraw 零件几何和公开套装库存，不代表实物清点结果。各案例页列出了渲染所用社区模型的作者、来源和已知限制。第三方文件沿用各自的许可，原创内容尚未采用全仓库统一许可。
 

@@ -49,4 +49,4 @@ V2 的工坊净增 77 件，溪谷净增 104 件。V3 从烟囱拆下 4 件，�
 
 组合渲染保留了 [Vincent Messenet（Cheenzo）制作的 21325 社区模型](https://library.ldraw.org/omr/sets/1289)，未改动原模型，许可为 [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)。原作标注有缺件及缺印刷。渲染采用 LDraw 零件几何，透明效果、印刷和边线有所简化。
 
-桥头高差参考 Michael Horvath 和 Mike Gallagher 的 Datsville `snotroad_bridgeramp_a`（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）；轮轴限位参考 Orion Pobursky 的 10226 第 69 步（CC BY 2.0）。台阶和四叶水轮均按供件库存重新设计，未直接导入参考组件。
+桥头高差参考 Michael Horvath 和 Mike Gallagher 的 Datsville [侧拼桥坡](../../MOC-reference-library/models/dats-snotroad-bridgeramp-a/snotroad_bridgeramp_a.ldr)（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）；轮轴限位参考 Orion Pobursky 的 [10226 螺旋桨组件](../../MOC-reference-library/models/nova-10226-geared-propeller/source.mpd)第 69 步（CC BY 2.0）。台阶和四叶水轮均按供件库存重新设计，未直接导入参考组件。

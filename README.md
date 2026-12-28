@@ -44,7 +44,7 @@ The **21310 Old Fishing Store** keeps its opening back wall. Parts from **10297 
 
 ## Resources and credits
 
-[Agent instructions](AGENTS.md) · [Building techniques and credits](MOC-reference-library/README.md) · [Roadmap and limitations](ROADMAP.md)
+[Agent instructions](AGENTS.md) · [MOC reference library (65 entries)](MOC-reference-library/README.md) · [Roadmap and limitations](ROADMAP.md)
 
 These examples use LDraw geometry and published donor inventories, not a physical count. Each case study credits the community model used in its renders and lists known limitations. Third-party files retain their own licenses. There is no repository-wide license for original content.
 

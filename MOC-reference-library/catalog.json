@@ -24,7 +24,8 @@
       "license": "CC BY 2.0 (CCAL 2.0 header)",
       "scope": "upstream-construction",
       "local_model": "models/nova-street-lantern/street-lantern.mpd",
-      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability.",
+      "scale_hint": "Compare dimensions with nearby objects and minifigures in the original scene."
     },
     {
       "id": "nova-swivel-armchair",
@@ -48,7 +49,8 @@
       "license": "CC BY 2.0 (CCAL 2.0 header)",
       "scope": "upstream-construction",
       "local_model": "models/nova-swivel-armchair/preview.mpd",
-      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability.",
+      "scale_hint": "Compare dimensions with nearby objects and minifigures in the original scene."
     },
     {
       "id": "nova-warehouse-forklift",
@@ -72,7 +74,8 @@
       "license": "CC BY 2.0 (CCAL 2.0 header)",
       "scope": "upstream-construction",
       "local_model": "models/nova-warehouse-forklift/source.mpd",
-      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability.",
+      "scale_hint": "Check the prototype scale against the cabin, lane or parking space."
     },
     {
       "id": "nova-xmas-tree",
@@ -97,7 +100,8 @@
       "license": "CC BY 2.0 (CCAL 2.0 header)",
       "scope": "upstream-construction",
       "local_model": "models/nova-xmas-tree/source.mpd",
-      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability.",
+      "scale_hint": "Compare dimensions with nearby objects and minifigures in the original scene."
     },
     {
       "id": "nova-tree-trunk",
@@ -123,7 +127,8 @@
       "license": "CC BY 2.0 (CCAL 2.0 header)",
       "scope": "upstream-construction",
       "local_model": "models/nova-tree-trunk/source.mpd",
-      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability.",
+      "scale_hint": "Compare dimensions with nearby objects and minifigures in the original scene."
     },
     {
       "id": "nova-chameleon",
@@ -146,7 +151,8 @@
       "license": "CC BY 2.0 (CCAL 2.0 header)",
       "scope": "upstream-construction",
       "local_model": "models/nova-chameleon/source.mpd",
-      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability.",
+      "scale_hint": "Study the shape. Omit extra animals by default. Add one only if it serves the scene and fits the minifigures and habitat. Leave it out if scale is uncertain."
     },
     {
       "id": "nova-cat",
@@ -169,7 +175,8 @@
       "license": "File-level license not confirmed",
       "scope": "reference-only",
       "local_model": null,
-      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability.",
+      "scale_hint": "Study the shape. Omit extra animals by default. Add one only if it serves the scene and fits the minifigures and habitat. Leave it out if scale is uncertain."
     },
     {
       "id": "nova-parrot",
@@ -193,7 +200,8 @@
       "license": "File-level license not confirmed",
       "scope": "reference-only",
       "local_model": null,
-      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability.",
+      "scale_hint": "Study the shape. Omit extra animals by default. Add one only if it serves the scene and fits the minifigures and habitat. Leave it out if scale is uncertain."
     },
     {
       "id": "dats-busstop",
@@ -216,7 +224,8 @@
       "license": "CC BY-SA 4.0",
       "scope": "source-licensed",
       "local_model": "models/dats-busstop/infrastructure_busstop.ldr",
-      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability.",
+      "scale_hint": "Compare dimensions with nearby objects and minifigures in the original scene."
     },
     {
       "id": "dats-streetlamp",
@@ -239,7 +248,8 @@
       "license": "CC BY-SA 4.0",
       "scope": "source-licensed",
       "local_model": "models/dats-streetlamp/infrastructure_streetlamp_02.ldr",
-      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability.",
+      "scale_hint": "Compare dimensions with nearby objects and minifigures in the original scene."
     },
     {
       "id": "dats-park1",
@@ -263,7 +273,8 @@
       "license": "CC BY-SA 4.0",
       "scope": "source-licensed",
       "local_model": "models/dats-park1/building_049_smallpark01.mpd",
-      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability.",
+      "scale_hint": "Compare dimensions with nearby objects and minifigures in the original scene."
     },
     {
       "id": "dats-park2",
@@ -287,7 +298,8 @@
       "license": "CC BY-SA 4.0",
       "scope": "source-licensed",
       "local_model": "models/dats-park2/building_050_smallpark02.mpd",
-      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability.",
+      "scale_hint": "Compare dimensions with nearby objects and minifigures in the original scene."
     },
     {
       "id": "dats-mailbox",
@@ -310,7 +322,8 @@
       "license": "CC BY-SA 4.0",
       "scope": "source-licensed",
       "local_model": "models/dats-mailbox/infrastructure_mailbox.ldr",
-      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability.",
+      "scale_hint": "Compare dimensions with nearby objects and minifigures in the original scene."
     },
     {
       "id": "dats-trashcan",
@@ -332,7 +345,8 @@
       "license": "CC BY-SA 4.0",
       "scope": "source-licensed",
       "local_model": "models/dats-trashcan/infrastructure_trashcan.ldr",
-      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability.",
+      "scale_hint": "Compare dimensions with nearby objects and minifigures in the original scene."
     },
     {
       "id": "dats-marketstall",
@@ -355,7 +369,8 @@
       "license": "File-level license not confirmed",
       "scope": "reference-only",
       "local_model": null,
-      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability.",
+      "scale_hint": "Compare dimensions with nearby objects and minifigures in the original scene."
     },
     {
       "id": "dats-lamp1",
@@ -377,7 +392,8 @@
       "license": "File-level license not confirmed",
       "scope": "reference-only",
       "local_model": null,
-      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability.",
+      "scale_hint": "Compare dimensions with nearby objects and minifigures in the original scene."
     },
     {
       "id": "nova-park-bench",
@@ -394,7 +410,10 @@
       "license": "File-level license not confirmed",
       "scope": "reference-only",
       "local_model": null,
-      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability.",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "scale_hint": "Compare dimensions with nearby objects and minifigures in the original scene."
     },
     {
       "id": "nova-small-ornamental-tree",
@@ -411,7 +430,10 @@
       "license": "File-level license not confirmed",
       "scope": "reference-only",
       "local_model": null,
-      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability.",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "scale_hint": "Compare dimensions with nearby objects and minifigures in the original scene."
     },
     {
       "id": "nova-sakura-garden",
@@ -430,7 +452,1054 @@
       "license": "File-level license not confirmed",
       "scope": "reference-only",
       "local_model": null,
-      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability.",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "scale_hint": "Compare dimensions with nearby objects and minifigures in the original scene."
+    },
+    {
+      "id": "nova-10182-roof-tower",
+      "name": "Corner tower roof",
+      "category": "Roofs",
+      "form": "Subassembly",
+      "tags": [
+        "hinge",
+        "slope",
+        "arch"
+      ],
+      "lesson": "Bring four hinged slopes together at the peak. Follow the eaves down to the arched window.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/10182-roof-tower/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Max Martin Richter [MMR1988]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-10182-roof-tower/source.mpd",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Compare ridge height, window width and eave projection with the existing roof."
+    },
+    {
+      "id": "nova-10258-rounded-roof",
+      "name": "Rounded double-decker roof",
+      "category": "Roofs",
+      "form": "Subassembly",
+      "tags": [
+        "curve",
+        "SNOT",
+        "eaves"
+      ],
+      "lesson": "Turn curved slopes along the long edge with brackets to soften a square roofline.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/10258-rounded-roof/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Philippe Hurbain [Philo]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-10258-rounded-roof/source.mpd",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Compare ridge height, window width and eave projection with the existing roof."
+    },
+    {
+      "id": "nova-10272-glazed-wall",
+      "name": "Sideways glazing",
+      "category": "Facades",
+      "form": "Subassembly",
+      "tags": [
+        "glass",
+        "shop window",
+        "SNOT"
+      ],
+      "lesson": "Check how the windshield sits in the parent model. Compare the width of the mullions with the clear opening.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/10272-glazed-wall/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Orion Pobursky [OrionP]",
+        "Yu Zhang [ishkafel]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-10272-glazed-wall/source.mpd",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Match door and window dimensions and floor height."
+    },
+    {
+      "id": "nova-10278-vine-column",
+      "name": "Vine-covered stone column",
+      "category": "Vegetation",
+      "form": "Subassembly",
+      "tags": [
+        "vine",
+        "stone wall",
+        "bar"
+      ],
+      "lesson": "Use sideways masonry and projecting bars to separate vines from stonework and keep the window clear.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/10278-vine-column/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Philippe Hurbain [Philo]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-10278-vine-column/source.mpd",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check the canopy against windowsills, eaves, walkways and sightlines."
+    },
+    {
+      "id": "nova-21046-recessed-entrance",
+      "name": "Recessed entrance",
+      "category": "Facades",
+      "form": "Subassembly",
+      "tags": [
+        "porch",
+        "SNOT",
+        "vertical ribs"
+      ],
+      "lesson": "Use side studs and vertical ribs to set the doorway back. Check the remaining clear width.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/21046-recessed-entrance/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Orion Pobursky [OrionP]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-21046-recessed-entrance/source.mpd",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Match door and window dimensions and floor height."
+    },
+    {
+      "id": "nova-21319-patterned-floor",
+      "name": "Patterned floor",
+      "category": "Paving",
+      "form": "Subassembly",
+      "tags": [
+        "floor",
+        "pattern",
+        "SNOT"
+      ],
+      "lesson": "Turn bricks and plates on edge for fine stripes. Match the height of the surrounding floor.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/21319-patterned-floor/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Vincent Messenet [Cheenzo]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-21319-patterned-floor/source.mpd",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check both end heights, stride length and clear width."
+    },
+    {
+      "id": "nova-6392-hinged-cabin-roof",
+      "name": "Hinged cabin roof",
+      "category": "Roofs",
+      "form": "Subassembly",
+      "tags": [
+        "hinge",
+        "windows",
+        "slope"
+      ],
+      "lesson": "Place the hinge above the windows and check the path of both slopes as the roof opens.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/6392-hinged-cabin-roof/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Robert Paciorek [bercik]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-6392-hinged-cabin-roof/source.mpd",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Compare ridge height, window width and eave projection with the existing roof."
+    },
+    {
+      "id": "nova-8855-pontoons",
+      "name": "Twin floats",
+      "category": "Waterfront",
+      "form": "Subassembly",
+      "tags": [
+        "pontoon",
+        "Technic",
+        "waterline"
+      ],
+      "lesson": "Study the shape of the stepped floats and their spacing under the fuselage.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/8855-pontoons/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Ignacio Fernandez Galvan [jellby]"
+      ],
+      "license": "Link only. Check upstream terms before use.",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Use the waterline and minifigure positions to judge freeboard, bank height and workspace."
+    },
+    {
+      "id": "nova-7893-boarding-stairs",
+      "name": "Mobile boarding stairs",
+      "category": "Access",
+      "form": "Subassembly",
+      "tags": [
+        "stairs",
+        "wheel plate",
+        "gangway"
+      ],
+      "lesson": "Check how the stair unit sits on the wheel plate. Choose stairs that reach the new platform.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/7893-boarding-stairs/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Philippe Hurbain [Philo]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-7893-boarding-stairs/source.mpd",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check reach, platform heights and clear width for passage."
+    },
+    {
+      "id": "nova-5892-snot-nose",
+      "name": "Aircraft nose with studs on two axes",
+      "category": "Transport",
+      "form": "Subassembly",
+      "tags": [
+        "aircraft nose",
+        "curve",
+        "bow"
+      ],
+      "lesson": "Combine curved slopes on top with wedges on the sides to taper a nose or bow.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/5892-snot-nose/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Takeshi Takahashi [RainbowDolphin]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-5892-snot-nose/source.mpd",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check the prototype scale against the cabin, lane or parking space."
+    },
+    {
+      "id": "nova-10226-geared-propeller",
+      "name": "Radial engine and propeller",
+      "category": "Mechanisms",
+      "form": "Subassembly",
+      "tags": [
+        "axle",
+        "clip",
+        "hub"
+      ],
+      "lesson": "Study the eight cylinders around the axle and check clearance for the propeller blades.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/10226-geared-propeller/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Orion Pobursky [OrionP]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-10226-geared-propeller/source.mpd",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check the operator position and range of motion."
+    },
+    {
+      "id": "nova-4915-tractor-unit",
+      "name": "Compact tractor unit",
+      "category": "Transport",
+      "form": "Subassembly",
+      "tags": [
+        "cab",
+        "towing",
+        "chassis"
+      ],
+      "lesson": "Measure the distance from the short cab to the rear hitch.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/4915-tractor-unit/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Ken Drew [Ken]"
+      ],
+      "license": "Link only. Check upstream terms before use.",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check the prototype scale against the cabin, lane or parking space."
+    },
+    {
+      "id": "nova-7893-wheel-bogie",
+      "name": "Four-wheel bogie",
+      "category": "Transport",
+      "form": "Subassembly",
+      "tags": [
+        "axle",
+        "cart",
+        "handcart"
+      ],
+      "lesson": "Join two axle plates under one top plate. Size the cart to fit the aisle.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/7893-wheel-bogie/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Philippe Hurbain [Philo]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-7893-wheel-bogie/source.mpd",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check the prototype scale against the cabin, lane or parking space."
+    },
+    {
+      "id": "nova-5892-plate-wing",
+      "name": "Wedge-plate wing",
+      "category": "Transport",
+      "form": "Subassembly",
+      "tags": [
+        "wedge plate",
+        "staggered joints",
+        "wing"
+      ],
+      "lesson": "Overlap two layers of wedge plates. Compare the thin edge with the thicker wing root.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/5892-plate-wing/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Takeshi Takahashi [RainbowDolphin]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-5892-plate-wing/source.mpd",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check the prototype scale against the cabin, lane or parking space."
+    },
+    {
+      "id": "nova-10269-primary-drive-cover",
+      "name": "Round drive cover",
+      "category": "Mechanisms",
+      "form": "Subassembly",
+      "tags": [
+        "headlight brick",
+        "disc",
+        "winch"
+      ],
+      "lesson": "Mount the round housing on four headlight bricks. Try the same arrangement for a winch cover.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/10269-primary-drive-cover/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Orion Pobursky [OrionP]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-10269-primary-drive-cover/source.mpd",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check the operator position and range of motion."
+    },
+    {
+      "id": "nova-layered-tree",
+      "name": "Layered tree canopy",
+      "category": "Vegetation",
+      "form": "Subassembly",
+      "tags": [
+        "trunk",
+        "canopy",
+        "visibility"
+      ],
+      "lesson": "Compare three spreading tiers of foliage with the footprint of the roots.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/layered-tree/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Robert Paciorek [bercik]"
+      ],
+      "license": "Link only. Check upstream terms before use.",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check the canopy against windowsills, eaves, walkways and sightlines."
+    },
+    {
+      "id": "nova-dormer-balcony",
+      "name": "Dormer and balcony",
+      "category": "Roofs",
+      "form": "Subassembly",
+      "tags": [
+        "pitched roof",
+        "railing",
+        "skylight"
+      ],
+      "lesson": "Break up a long slope with a dormer. Offset the balcony rail and handrail to add depth.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/dormer-balcony/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Ulrich Röder [UR]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-dormer-balcony/source.mpd",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Compare ridge height, window width and eave projection with the existing roof."
+    },
+    {
+      "id": "nova-faceted-ship-bow",
+      "name": "Faceted bow",
+      "category": "Waterfront",
+      "form": "Subassembly",
+      "tags": [
+        "bow",
+        "facets",
+        "hull"
+      ],
+      "lesson": "Check the orientation in the parent model to see how the angled faces meet at the bow.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/faceted-ship-bow/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Tomas Kralicek [RabbiT_CZ]"
+      ],
+      "license": "Link only. Check upstream terms before use.",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Use the waterline and minifigure positions to judge freeboard, bank height and workspace."
+    },
+    {
+      "id": "nova-fire-escape-railing",
+      "name": "Fire escape railing",
+      "category": "Access",
+      "form": "Subassembly",
+      "tags": [
+        "railing",
+        "clip",
+        "platform"
+      ],
+      "lesson": "Study the bar and clip joints. Check platform support separately.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/fire-escape-railing/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Max Martin Richter [MMR1988]"
+      ],
+      "license": "Link only. Check upstream terms before use.",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check reach, platform heights and clear width for passage."
+    },
+    {
+      "id": "nova-moulded-staircase",
+      "name": "Molded staircase",
+      "category": "Access",
+      "form": "Subassembly",
+      "tags": [
+        "stairs",
+        "opening",
+        "headroom"
+      ],
+      "lesson": "Use the stair dimensions to size the opening in the floor above and check headroom.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/moulded-staircase/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Max Martin Richter [MMR1988]"
+      ],
+      "license": "Link only. Check upstream terms before use.",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check reach, platform heights and clear width for passage."
+    },
+    {
+      "id": "nova-shuttered-window",
+      "name": "Shuttered window",
+      "category": "Facades",
+      "form": "Subassembly",
+      "tags": [
+        "shutters",
+        "window frame",
+        "clearance"
+      ],
+      "lesson": "Measure how much wall space the open shutters need.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/shuttered-window/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Willy Tschager [Holly-Wood]"
+      ],
+      "license": "Link only. Check upstream terms before use.",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Match door and window dimensions and floor height."
+    },
+    {
+      "id": "nova-timbered-wall",
+      "name": "Timber-framed wall",
+      "category": "Facades",
+      "form": "Subassembly",
+      "tags": [
+        "timber",
+        "corner",
+        "arch"
+      ],
+      "lesson": "Identify which beams are printed details and which pieces actually support the roof.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/timbered-wall/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Stefan Frenz [smf]"
+      ],
+      "license": "Link only. Check upstream terms before use.",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Match door and window dimensions and floor height."
+    },
+    {
+      "id": "nova-truck-loading-ramp",
+      "name": "Truck loading ramp",
+      "category": "Access",
+      "form": "Subassembly",
+      "tags": [
+        "loading",
+        "ramp",
+        "rails"
+      ],
+      "lesson": "Compare the width of the two stowed rails with their length when extended.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/truck-loading-ramp/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Marc Giraudet [Mad_Marc]"
+      ],
+      "license": "Link only. Check upstream terms before use.",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check reach, platform heights and clear width for passage."
+    },
+    {
+      "id": "nova-10294-hull-panels",
+      "name": "Ship hull and deck section",
+      "category": "Waterfront",
+      "form": "Subassembly",
+      "tags": [
+        "hull",
+        "SNOT",
+        "curves"
+      ],
+      "lesson": "Study how plates of different colors overlap across deck sections. Check the joins in the parent model.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/10294-hull-panels/s17-10294-titanic-hull/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Jens Brühl [jb70]"
+      ],
+      "license": "Link only. Check upstream terms before use.",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Use the waterline and minifigure positions to judge freeboard, bank height and workspace."
+    },
+    {
+      "id": "dats-building-020-baitshop",
+      "name": "Bait shop",
+      "category": "Waterfront",
+      "form": "Scene or component",
+      "tags": [
+        "fishing harbor",
+        "buoy",
+        "compressor"
+      ],
+      "lesson": "Inspect the buoy and compressor submodels separately. Choose equipment that fits the storefront.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/building_020_baitshop.mpd",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Brian Sauls",
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-building-020-baitshop/building_020_baitshop.mpd",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Use the waterline and minifigure positions to judge freeboard, bank height and workspace."
+    },
+    {
+      "id": "dats-building-066-tripeakwhitehouse",
+      "name": "Triple-gabled house",
+      "category": "Roofs",
+      "form": "Scene or component",
+      "tags": [
+        "gable",
+        "layers",
+        "windows"
+      ],
+      "lesson": "Compare the roof, window and floor submodels to see how the three gables repeat across the facade.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/building_066_tripeakwhitehouse.mpd",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-building-066-tripeakwhitehouse/building_066_tripeakwhitehouse.mpd",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Compare ridge height, window width and eave projection with the existing roof."
+    },
+    {
+      "id": "dats-building-070-bikerack",
+      "name": "Bicycle rack",
+      "category": "Streetscape",
+      "form": "Scene or component",
+      "tags": [
+        "parking",
+        "bicycle"
+      ],
+      "lesson": "Use the distance between wheels to estimate curbside parking space.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/building_070_bikerack.mpd",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Jacob Sparre Andersen"
+      ],
+      "license": "Link only. Check upstream terms before use.",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Compare dimensions with nearby objects and minifigures in the original scene."
+    },
+    {
+      "id": "dats-building-071-boathouse",
+      "name": "Faroese boathouse",
+      "category": "Waterfront",
+      "form": "Scene or component",
+      "tags": [
+        "boathouse",
+        "shoreline",
+        "roof"
+      ],
+      "lesson": "Compare the entrance and pitched roof with the space available for work at the water’s edge.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/building_071_boathouse.mpd",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Jacob Sparre Andersen"
+      ],
+      "license": "Link only. Check upstream terms before use.",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Use the waterline and minifigure positions to judge freeboard, bank height and workspace."
+    },
+    {
+      "id": "dats-furniture-001-watercooler",
+      "name": "Water cooler",
+      "category": "Interiors",
+      "form": "Scene or component",
+      "tags": [
+        "water bottle",
+        "cabinet"
+      ],
+      "lesson": "Compare the clear cylinder with the width of the square cabinet.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/furniture_001_watercooler.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-furniture-001-watercooler/furniture_001_watercooler.ldr",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check seated minifigure height, hand position and available room width."
+    },
+    {
+      "id": "dats-furniture-002-coffeemaker",
+      "name": "Coffee maker",
+      "category": "Interiors",
+      "form": "Scene or component",
+      "tags": [
+        "jumper plate",
+        "round lid"
+      ],
+      "lesson": "Center the round lid over the body with a jumper plate.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/furniture_002_coffeemaker.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-furniture-002-coffeemaker/furniture_002_coffeemaker.ldr",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check seated minifigure height, hand position and available room width."
+    },
+    {
+      "id": "dats-furniture-004-bed",
+      "name": "Bed",
+      "category": "Interiors",
+      "form": "Scene or component",
+      "tags": [
+        "headboard",
+        "mattress"
+      ],
+      "lesson": "Compare headboard thickness with the length of the sleeping surface.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/furniture_004_bed.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-furniture-004-bed/furniture_004_bed.ldr",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check seated minifigure height, hand position and available room width."
+    },
+    {
+      "id": "dats-furniture-006-sofa",
+      "name": "Sofa",
+      "category": "Interiors",
+      "form": "Scene or component",
+      "tags": [
+        "backrest",
+        "cushion"
+      ],
+      "lesson": "Finish the edges with tiles and check the height of the backrest above the seat.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/furniture_006_sofa.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-furniture-006-sofa/furniture_006_sofa.ldr",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check seated minifigure height, hand position and available room width."
+    },
+    {
+      "id": "dats-furniture-007-stove",
+      "name": "Stove",
+      "category": "Interiors",
+      "form": "Scene or component",
+      "tags": [
+        "printed tile",
+        "kitchen"
+      ],
+      "lesson": "Printed tiles suggest burners. A plain worktop also works if those tiles are unavailable.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/furniture_007_stove.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-furniture-007-stove/furniture_007_stove.ldr",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check seated minifigure height, hand position and available room width."
+    },
+    {
+      "id": "dats-furniture-008-tableandchairs",
+      "name": "Dining table and chairs",
+      "category": "Interiors",
+      "form": "Scene or component",
+      "tags": [
+        "table leg",
+        "chair"
+      ],
+      "lesson": "Check the space between the cylindrical table legs and the molded chairs.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/furniture_008_tableandchairs.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-furniture-008-tableandchairs/furniture_008_tableandchairs.ldr",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check seated minifigure height, hand position and available room width."
+    },
+    {
+      "id": "dats-furniture-011-sink2x2",
+      "name": "Compact sink",
+      "category": "Interiors",
+      "form": "Scene or component",
+      "tags": [
+        "faucet",
+        "inverted slope"
+      ],
+      "lesson": "Narrow the cabinet below a 2 × 2 counter with inverted slopes.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/furniture_011_sink2x2.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-furniture-011-sink2x2/furniture_011_sink2x2.ldr",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check seated minifigure height, hand position and available room width."
+    },
+    {
+      "id": "dats-infrastructure-firehydrant",
+      "name": "Fire hydrant",
+      "category": "Streetscape",
+      "form": "Scene or component",
+      "tags": [
+        "cylinder",
+        "multidirectional brick"
+      ],
+      "lesson": "Mount outlets on side studs and cap the cylinder with a small round plate.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/infrastructure_firehydrant.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Ryan Dennett"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-infrastructure-firehydrant/infrastructure_firehydrant.ldr",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Compare dimensions with nearby objects and minifigures in the original scene."
+    },
+    {
+      "id": "dats-plant-bigtree-03",
+      "name": "Tree with arched branches",
+      "category": "Vegetation",
+      "form": "Scene or component",
+      "tags": [
+        "arch brick",
+        "foliage"
+      ],
+      "lesson": "Spread the branches with arches to keep a path open beneath the canopy.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/plant_bigtree_03.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-plant-bigtree-03/plant_bigtree_03.ldr",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check the canopy against windowsills, eaves, walkways and sightlines."
+    },
+    {
+      "id": "dats-plant-bigtree-04",
+      "name": "Tree with sloped branches",
+      "category": "Vegetation",
+      "form": "Scene or component",
+      "tags": [
+        "slope",
+        "canopy"
+      ],
+      "lesson": "Vary how far each layer of slopes projects for a less regular outline.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/plant_bigtree_04.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-plant-bigtree-04/plant_bigtree_04.ldr",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check the canopy against windowsills, eaves, walkways and sightlines."
+    },
+    {
+      "id": "dats-plant-bigtree-06",
+      "name": "Pair of trees",
+      "category": "Vegetation",
+      "form": "Scene or component",
+      "tags": [
+        "grove",
+        "spacing"
+      ],
+      "lesson": "Inspect each tree separately, then compare the two canopy widths with the gap between them.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/plant_bigtree_06.mpd",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Tim Gould"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-plant-bigtree-06/plant_bigtree_06.mpd",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check the canopy against windowsills, eaves, walkways and sightlines."
+    },
+    {
+      "id": "dats-plant-cornplant-01",
+      "name": "Corn plant",
+      "category": "Vegetation",
+      "form": "Scene or component",
+      "tags": [
+        "field",
+        "stalk"
+      ],
+      "lesson": "Use thin stems and small round parts to distinguish the leaves and ears of corn.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/plant_cornplant_01.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-plant-cornplant-01/plant_cornplant_01.ldr",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check the canopy against windowsills, eaves, walkways and sightlines."
+    },
+    {
+      "id": "dats-snotroad-bridgeramp-a",
+      "name": "Sideways-built bridge ramp",
+      "category": "Paving",
+      "form": "Scene or component",
+      "tags": [
+        "bridge",
+        "ramp",
+        "SNOT"
+      ],
+      "lesson": "Compare the road level with the end of the ramp where bricks, plates and tiles meet.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/snotroad_bridgeramp_a.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath, based on designs by Mike Gallagher"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-snotroad-bridgeramp-a/snotroad_bridgeramp_a.ldr",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check both end heights, stride length and clear width."
+    },
+    {
+      "id": "dats-vehicle-003-redfireboat",
+      "name": "Red fireboat",
+      "category": "Waterfront",
+      "form": "Scene or component",
+      "tags": [
+        "boat",
+        "hull",
+        "helm"
+      ],
+      "lesson": "Locate the helm by the steering wheel and trace the transition from bow to deck.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/vehicle_003_redfireboat.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Ryan Dennett"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-vehicle-003-redfireboat/vehicle_003_redfireboat.ldr",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Use the waterline and minifigure positions to judge freeboard, bank height and workspace."
+    },
+    {
+      "id": "dats-vehicle-004-smallshuttle",
+      "name": "Small space shuttle",
+      "category": "Transport",
+      "form": "Scene or component",
+      "tags": [
+        "engine",
+        "cockpit"
+      ],
+      "lesson": "Check the width left for the console between the mirrored engines.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/vehicle_004_smallshuttle.mpd",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath",
+        "MLCad"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-vehicle-004-smallshuttle/vehicle_004_smallshuttle.mpd",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check the prototype scale against the cabin, lane or parking space."
+    },
+    {
+      "id": "dats-vehicle-013-yellowroundmailvan-parked",
+      "name": "Yellow mail van",
+      "category": "Transport",
+      "form": "Scene or component",
+      "tags": [
+        "van",
+        "parking"
+      ],
+      "lesson": "Measure the parked van’s footprint and clearance from the curb.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/vehicle_013_yellowroundmailvan_parked.mpd",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Jacob Sparre Andersen"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-vehicle-013-yellowroundmailvan-parked/vehicle_013_yellowroundmailvan_parked.mpd",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check the prototype scale against the cabin, lane or parking space."
+    },
+    {
+      "id": "dats-vehicle-016-redpickuptruck",
+      "name": "Red pickup truck",
+      "category": "Transport",
+      "form": "Scene or component",
+      "tags": [
+        "cargo bed",
+        "body"
+      ],
+      "lesson": "Compare cab length with bed length to divide the vehicle between passengers and cargo.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/vehicle_016_redpickuptruck.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Calvin Walton"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-vehicle-016-redpickuptruck/vehicle_016_redpickuptruck.ldr",
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check the prototype scale against the cabin, lane or parking space."
+    },
+    {
+      "id": "dats-vehicle-043-towercrane",
+      "name": "Tower crane",
+      "category": "Mechanisms",
+      "form": "Scene or component",
+      "tags": [
+        "jib",
+        "construction site"
+      ],
+      "lesson": "Use the sweep of the jib to estimate the working area.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/vehicle_043_towercrane.mpd",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Kevin Loch"
+      ],
+      "license": "Link only. Check upstream terms before use.",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "Untested. Check connections and stability with the actual inventory.",
+      "scale_hint": "Check the operator position and range of motion."
     }
   ]
 }

@@ -1,0 +1,1507 @@
+{
+  "schema_version": 1,
+  "description": "独立发散后按场景需求检索、并可在建模与余料扩建中复用的场景和结构技法参考索引",
+  "items": [
+    {
+      "id": "nova-street-lantern",
+      "name": "街道路灯",
+      "category": "街景",
+      "form": "独立摆件",
+      "tags": [
+        "路灯",
+        "灯柱",
+        "圆砖",
+        "透明件",
+        "无大底板"
+      ],
+      "lesson": "圆柱堆叠、透明灯罩、盘形灯帽；高度与配色可调整。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/street-lantern/street-lantern.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "ldraw-nova; lamp vocabulary from Marc Giraudet [Mad_Marc]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-street-lantern/street-lantern.mpd",
+      "physical_validation": "未进行；需按实际库存建模、检查连接及稳定性",
+      "scale_hint": "对照原场景人仔及相邻物件核对尺寸。"
+    },
+    {
+      "id": "nova-swivel-armchair",
+      "name": "侧向搭建扶手椅",
+      "category": "家具",
+      "form": "独立摆件",
+      "tags": [
+        "椅子",
+        "家具",
+        "SNOT",
+        "侧向拼搭"
+      ],
+      "lesson": "侧向安装平滑扶手；观察座位、扶手与支撑之间的连接。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/swivel-armchair/preview.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "ldraw-nova reference catalog",
+        "Philippe Hurbain [Philo]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-swivel-armchair/preview.mpd",
+      "physical_validation": "未进行；需按实际库存建模、检查连接及稳定性",
+      "scale_hint": "对照原场景人仔及相邻物件核对尺寸。"
+    },
+    {
+      "id": "nova-warehouse-forklift",
+      "name": "小型叉车",
+      "category": "交通",
+      "form": "独立摆件",
+      "tags": [
+        "车",
+        "叉车",
+        "车轮",
+        "车轴",
+        "门架"
+      ],
+      "lesson": "轮轴和车轮组合、升降门架造型、紧凑车辆轮廓；不代表具有真实升降功能。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/warehouse-forklift/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Robert Paciorek [bercik]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-warehouse-forklift/source.mpd",
+      "physical_validation": "未进行；需按实际库存建模、检查连接及稳定性",
+      "scale_hint": "对照座舱、车道或停靠空间，先确认原型尺度。"
+    },
+    {
+      "id": "nova-xmas-tree",
+      "name": "小型圣诞树结构",
+      "category": "自然",
+      "form": "独立摆件/局部绿化",
+      "tags": [
+        "树",
+        "针叶",
+        "植被",
+        "SNOT",
+        "多面搭建"
+      ],
+      "lesson": "树干中心轴、四向连接件与对称枝叶组合；来源为套装结构研究，不是原创独立 MOC。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/10267-christmas-tree/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Orion Pobursky [OrionP]",
+        "Gerald Lasser [GeraldLasser]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-xmas-tree/source.mpd",
+      "physical_validation": "未进行；需按实际库存建模、检查连接及稳定性",
+      "scale_hint": "对照原场景人仔及相邻物件核对尺寸。"
+    },
+    {
+      "id": "nova-tree-trunk",
+      "name": "树干及根部参考",
+      "category": "自然",
+      "form": "局部结构",
+      "tags": [
+        "树",
+        "根",
+        "树干",
+        "曲线",
+        "转向搭建"
+      ],
+      "lesson": "水平拼接后转立的树干、曲面件作为树根；分枝结构仍需独立验证。来源为套装结构研究。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/21325-tree-trunk/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Vincent Messenet [Cheenzo]",
+        "Gerald Lasser [GeraldLasser]",
+        "Philippe Hurbain [Philo]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-tree-trunk/source.mpd",
+      "physical_validation": "未进行；需按实际库存建模、检查连接及稳定性",
+      "scale_hint": "对照原场景人仔及相邻物件核对尺寸。"
+    },
+    {
+      "id": "nova-chameleon",
+      "name": "变色龙结构参考",
+      "category": "动物",
+      "form": "独立摆件",
+      "tags": [
+        "动物",
+        "爬行动物",
+        "球铰",
+        "斜向连接"
+      ],
+      "lesson": "多色身体、眼部角度、球铰四肢；来源为套装结构研究。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/31031-chameleon/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Marc Giraudet [Mad_Marc]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-chameleon/source.mpd",
+      "physical_validation": "未进行；需按实际库存建模、检查连接及稳定性",
+      "scale_hint": "仅学习造型。新增动物默认不搭、不入组。先确认场景用途，再用同景人仔与栖位核对体量，比例存疑则省略。"
+    },
+    {
+      "id": "nova-cat",
+      "name": "积木猫",
+      "category": "动物",
+      "form": "独立摆件",
+      "tags": [
+        "猫",
+        "小动物",
+        "头部",
+        "关节"
+      ],
+      "lesson": "转角头部、夹杆与关节、腿脚造型；用于结构学习，模型文件未找到明确逐项再分发许可。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/cat/cat.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "LEGO Digital Designer 4.3 (source header); preparation by ldraw-nova"
+      ],
+      "license": "未确认文件级许可",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "未进行；需按实际库存建模、检查连接及稳定性",
+      "scale_hint": "仅学习造型。新增动物默认不搭、不入组。先确认场景用途，再用同景人仔与栖位核对体量，比例存疑则省略。"
+    },
+    {
+      "id": "nova-parrot",
+      "name": "积木鹦鹉",
+      "category": "动物",
+      "form": "独立摆件",
+      "tags": [
+        "鸟",
+        "小动物",
+        "头部",
+        "羽翼",
+        "SNOT"
+      ],
+      "lesson": "多向拼接形成头、喙、翅膀等有轮廓的结构；模型文件未找到明确逐项再分发许可。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/parrot/parrot.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "marco9999; preparation by ldraw-nova"
+      ],
+      "license": "未确认文件级许可",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "未进行；需按实际库存建模、检查连接及稳定性",
+      "scale_hint": "仅学习造型。新增动物默认不搭、不入组。先确认场景用途，再用同景人仔与栖位核对体量，比例存疑则省略。"
+    },
+    {
+      "id": "dats-busstop",
+      "name": "公交站",
+      "category": "街景",
+      "form": "独立摆件",
+      "tags": [
+        "公交",
+        "站台",
+        "屋顶",
+        "街景"
+      ],
+      "lesson": "小体量候车设施、遮雨结构；不需要完整街道底板。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/infrastructure_busstop.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-busstop/infrastructure_busstop.ldr",
+      "physical_validation": "未进行；需按实际库存建模、检查连接及稳定性",
+      "scale_hint": "对照原场景人仔及相邻物件核对尺寸。"
+    },
+    {
+      "id": "dats-streetlamp",
+      "name": "三部件路灯",
+      "category": "街景",
+      "form": "独立摆件",
+      "tags": [
+        "路灯",
+        "街景",
+        "圆形",
+        "低件数"
+      ],
+      "lesson": "现成灯柱与透明圆件、盘件组合；极低零件数的形态表达。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/infrastructure_streetlamp_02.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-streetlamp/infrastructure_streetlamp_02.ldr",
+      "physical_validation": "未进行；需按实际库存建模、检查连接及稳定性",
+      "scale_hint": "对照原场景人仔及相邻物件核对尺寸。"
+    },
+    {
+      "id": "dats-park1",
+      "name": "小公园及游乐设施一",
+      "category": "局部微缩",
+      "form": "局部微缩/可提取独立摆件",
+      "tags": [
+        "公园",
+        "游乐",
+        "跷跷板",
+        "沙坑",
+        "旋转",
+        "小场景"
+      ],
+      "lesson": "内部子模型包含跷跷板、沙坑、旋转设施；应优先查看单独子模型，无须复刻整个公园底板。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/building_049_smallpark01.mpd",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-park1/building_049_smallpark01.mpd",
+      "physical_validation": "未进行；需按实际库存建模、检查连接及稳定性",
+      "scale_hint": "对照原场景人仔及相邻物件核对尺寸。"
+    },
+    {
+      "id": "dats-park2",
+      "name": "小公园及游乐设施二",
+      "category": "局部微缩",
+      "form": "局部微缩/可提取独立摆件",
+      "tags": [
+        "公园",
+        "滑梯",
+        "梯子",
+        "旋转",
+        "小场景"
+      ],
+      "lesson": "内部子模型包含滑梯、梯子及旋转设施；可按目标比例研究。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/building_050_smallpark02.mpd",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-park2/building_050_smallpark02.mpd",
+      "physical_validation": "未进行；需按实际库存建模、检查连接及稳定性",
+      "scale_hint": "对照原场景人仔及相邻物件核对尺寸。"
+    },
+    {
+      "id": "dats-mailbox",
+      "name": "小型邮箱",
+      "category": "街景",
+      "form": "独立摆件",
+      "tags": [
+        "邮箱",
+        "箱体",
+        "柱",
+        "街景"
+      ],
+      "lesson": "箱体、门与柱形支撑；原模型有特定零件，适配库存时也可考虑普通砖件重构。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/infrastructure_mailbox.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-mailbox/infrastructure_mailbox.ldr",
+      "physical_validation": "未进行；需按实际库存建模、检查连接及稳定性",
+      "scale_hint": "对照原场景人仔及相邻物件核对尺寸。"
+    },
+    {
+      "id": "dats-trashcan",
+      "name": "垃圾桶",
+      "category": "街景",
+      "form": "独立摆件",
+      "tags": [
+        "垃圾桶",
+        "低件数",
+        "专用件",
+        "街景"
+      ],
+      "lesson": "一个专用件即可表现的物件；作为低件数参照，而非普通砖件拼搭方案。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/infrastructure_trashcan.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-trashcan/infrastructure_trashcan.ldr",
+      "physical_validation": "未进行；需按实际库存建模、检查连接及稳定性",
+      "scale_hint": "对照原场景人仔及相邻物件核对尺寸。"
+    },
+    {
+      "id": "dats-marketstall",
+      "name": "小摊位",
+      "category": "街景",
+      "form": "独立摆件",
+      "tags": [
+        "小摊",
+        "摊位",
+        "棚顶",
+        "街景"
+      ],
+      "lesson": "立柱、顶部遮挡、摊位空间；作者明确但无文件级许可，暂不复制。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/building_081_marketstall.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Kevin Wilson"
+      ],
+      "license": "未确认文件级许可",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "未进行；需按实际库存建模、检查连接及稳定性",
+      "scale_hint": "对照原场景人仔及相邻物件核对尺寸。"
+    },
+    {
+      "id": "dats-lamp1",
+      "name": "多节圆砖路灯",
+      "category": "街景",
+      "form": "独立摆件",
+      "tags": [
+        "圆柱",
+        "路灯",
+        "堆叠"
+      ],
+      "lesson": "圆砖堆叠灯柱；作者或许可尚不明确，不复制模型。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/infrastructure_streetlamp_01.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Unknown"
+      ],
+      "license": "未确认文件级许可",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "未进行；需按实际库存建模、检查连接及稳定性",
+      "scale_hint": "对照原场景人仔及相邻物件核对尺寸。"
+    },
+    {
+      "id": "nova-park-bench",
+      "name": "公园长椅",
+      "category": "街景",
+      "form": "独立摆件",
+      "tags": [
+        "长椅",
+        "座椅",
+        "公园"
+      ],
+      "lesson": "参考座面和靠背构造；上游目录标记 hold，不能视为已核验或直接复用。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/tree/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/park-bench",
+      "license": "未单独核验",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "未进行",
+      "scale_hint": "对照原场景人仔及相邻物件核对尺寸。",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e"
+    },
+    {
+      "id": "nova-small-ornamental-tree",
+      "name": "小型装饰树",
+      "category": "自然",
+      "form": "独立摆件/局部绿化",
+      "tags": [
+        "树",
+        "植被",
+        "公园"
+      ],
+      "lesson": "关注紧凑枝叶分层；上游标记 hold，仅作灵感索引。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/tree/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/small-ornamental-tree",
+      "license": "未单独核验",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "未进行",
+      "scale_hint": "对照原场景人仔及相邻物件核对尺寸。",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e"
+    },
+    {
+      "id": "nova-sakura-garden",
+      "name": "局部庭园结构",
+      "category": "自然",
+      "form": "大型案例中的局部结构",
+      "tags": [
+        "庭园",
+        "小桥",
+        "灯笼",
+        "树",
+        "水景"
+      ],
+      "lesson": "从庭园中检索桥、灯笼、树及水景子模型；不导入完整底板或整体布局。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/tree/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/sakura-garden",
+      "license": "未单独核验",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "未进行",
+      "scale_hint": "对照原场景人仔及相邻物件核对尺寸。",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e"
+    },
+    {
+      "id": "nova-10182-roof-tower",
+      "name": "拱顶角塔",
+      "category": "屋顶",
+      "form": "局部结构",
+      "tags": [
+        "铰链",
+        "斜坡",
+        "拱门"
+      ],
+      "lesson": "用四组铰接坡面收束塔顶，观察檐口如何过渡到拱窗。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/10182-roof-tower/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Max Martin Richter [MMR1988]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-10182-roof-tower/source.mpd",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "比对原屋脊、窗宽与檐口挑出量。"
+    },
+    {
+      "id": "nova-10258-rounded-roof",
+      "name": "双层巴士圆顶",
+      "category": "屋顶",
+      "form": "局部结构",
+      "tags": [
+        "弧面",
+        "侧拼",
+        "屋檐"
+      ],
+      "lesson": "用支架把弧面砖转向长边，适合柔化生硬的直角檐口。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/10258-rounded-roof/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Philippe Hurbain [Philo]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-10258-rounded-roof/source.mpd",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "比对原屋脊、窗宽与檐口挑出量。"
+    },
+    {
+      "id": "nova-10272-glazed-wall",
+      "name": "侧装玻璃墙",
+      "category": "立面",
+      "form": "局部结构",
+      "tags": [
+        "玻璃",
+        "橱窗",
+        "侧拼"
+      ],
+      "lesson": "观察挡风玻璃在母模型中的朝向，比较竖框与采光面宽度。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/10272-glazed-wall/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Orion Pobursky [OrionP]",
+        "Yu Zhang [ishkafel]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-10272-glazed-wall/source.mpd",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "按原门窗宽高和层高缩放。"
+    },
+    {
+      "id": "nova-10278-vine-column",
+      "name": "攀藤石柱",
+      "category": "植被",
+      "form": "局部结构",
+      "tags": [
+        "藤蔓",
+        "石墙",
+        "凸杆"
+      ],
+      "lesson": "用侧向石纹与凸杆分开墙面和藤蔓，给窗框留空。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/10278-vine-column/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Philippe Hurbain [Philo]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-10278-vine-column/source.mpd",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "对照窗台、檐口和通道，检查冠幅及遮挡。"
+    },
+    {
+      "id": "nova-21046-recessed-entrance",
+      "name": "凹入式入口",
+      "category": "立面",
+      "form": "局部结构",
+      "tags": [
+        "门廊",
+        "侧拼",
+        "竖肋"
+      ],
+      "lesson": "利用侧凸点与竖肋制造入口进深，注意净通行宽度。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/21046-recessed-entrance/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Orion Pobursky [OrionP]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-21046-recessed-entrance/source.mpd",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "按原门窗宽高和层高缩放。"
+    },
+    {
+      "id": "nova-21319-patterned-floor",
+      "name": "拼花地坪",
+      "category": "铺装",
+      "form": "局部结构",
+      "tags": [
+        "地板",
+        "拼花",
+        "侧拼"
+      ],
+      "lesson": "砖与板立放形成细纹，先核对周边地面的标高。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/21319-patterned-floor/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Vincent Messenet [Cheenzo]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-21319-patterned-floor/source.mpd",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "核对两端标高、步幅与通道净宽。"
+    },
+    {
+      "id": "nova-6392-hinged-cabin-roof",
+      "name": "可掀舱顶",
+      "category": "屋顶",
+      "form": "局部结构",
+      "tags": [
+        "铰链",
+        "窗带",
+        "斜坡"
+      ],
+      "lesson": "在窗带上缘布置转轴，检查两侧坡面开启时的扫掠范围。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/6392-hinged-cabin-roof/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Robert Paciorek [bercik]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-6392-hinged-cabin-roof/source.mpd",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "比对原屋脊、窗宽与檐口挑出量。"
+    },
+    {
+      "id": "nova-8855-pontoons",
+      "name": "双浮筒",
+      "category": "水岸",
+      "form": "局部结构",
+      "tags": [
+        "浮筒",
+        "科技件",
+        "水线"
+      ],
+      "lesson": "对比阶梯式双浮筒与机身的间距，仅借鉴外形。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/8855-pontoons/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Ignacio Fernandez Galvan [jellby]"
+      ],
+      "license": "仅链接，使用前查阅上游条款",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "以水线和人仔站位核对舷高、岸高与作业空间。"
+    },
+    {
+      "id": "nova-7893-boarding-stairs",
+      "name": "移动登机梯",
+      "category": "设施",
+      "form": "局部结构",
+      "tags": [
+        "楼梯",
+        "轮板",
+        "栈桥"
+      ],
+      "lesson": "观察一体梯与轮板的相对位置，迁移时按平台高差重选梯段。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/7893-boarding-stairs/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Philippe Hurbain [Philo]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-7893-boarding-stairs/source.mpd",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "核对人仔可达高度、平台高差和通行净宽。"
+    },
+    {
+      "id": "nova-5892-snot-nose",
+      "name": "双向侧拼机鼻",
+      "category": "交通",
+      "form": "局部结构",
+      "tags": [
+        "机鼻",
+        "弧面",
+        "船首"
+      ],
+      "lesson": "顶部弧坡与侧面三角件共同收尖，可借鉴船首转角。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/5892-snot-nose/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Takeshi Takahashi [RainbowDolphin]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-5892-snot-nose/source.mpd",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "对照座舱、车道或停靠空间，先确认原型尺度。"
+    },
+    {
+      "id": "nova-10226-geared-propeller",
+      "name": "径向螺旋桨组件",
+      "category": "机械",
+      "form": "局部结构",
+      "tags": [
+        "轴",
+        "夹子",
+        "轮毂"
+      ],
+      "lesson": "观察八组气缸围绕中心轴排布及叶片净空。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/10226-geared-propeller/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Orion Pobursky [OrionP]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-10226-geared-propeller/source.mpd",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "核对操作位和运动范围。"
+    },
+    {
+      "id": "nova-4915-tractor-unit",
+      "name": "紧凑牵引车",
+      "category": "交通",
+      "form": "局部结构",
+      "tags": [
+        "驾驶室",
+        "牵引",
+        "车架"
+      ],
+      "lesson": "比较短车头与后挂点的距离。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/4915-tractor-unit/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Ken Drew [Ken]"
+      ],
+      "license": "仅链接，使用前查阅上游条款",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "对照座舱、车道或停靠空间，先确认原型尺度。"
+    },
+    {
+      "id": "nova-7893-wheel-bogie",
+      "name": "四轮小车架",
+      "category": "交通",
+      "form": "局部结构",
+      "tags": [
+        "轮轴",
+        "小车",
+        "手推车"
+      ],
+      "lesson": "两片轮轴板共用一块顶板，按通道宽度决定是否缩短。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/7893-wheel-bogie/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Philippe Hurbain [Philo]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-7893-wheel-bogie/source.mpd",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "对照座舱、车道或停靠空间，先确认原型尺度。"
+    },
+    {
+      "id": "nova-5892-plate-wing",
+      "name": "楔板机翼",
+      "category": "交通",
+      "form": "局部结构",
+      "tags": [
+        "楔板",
+        "错缝",
+        "薄翼"
+      ],
+      "lesson": "两层楔板搭接，观察薄边与根部的厚度差。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/5892-plate-wing/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Takeshi Takahashi [RainbowDolphin]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-5892-plate-wing/source.mpd",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "对照座舱、车道或停靠空间，先确认原型尺度。"
+    },
+    {
+      "id": "nova-10269-primary-drive-cover",
+      "name": "圆形传动罩",
+      "category": "机械",
+      "form": "局部结构",
+      "tags": [
+        "头灯砖",
+        "圆盘",
+        "绞盘"
+      ],
+      "lesson": "用四块头灯砖组织圆形外壳，可借鉴绞盘侧盖。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/10269-primary-drive-cover/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Orion Pobursky [OrionP]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-10269-primary-drive-cover/source.mpd",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "核对操作位和运动范围。"
+    },
+    {
+      "id": "nova-layered-tree",
+      "name": "分层树冠",
+      "category": "植被",
+      "form": "局部结构",
+      "tags": [
+        "树干",
+        "树冠",
+        "遮挡"
+      ],
+      "lesson": "三层枝叶逐级展开，比较冠幅与根部占地。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/layered-tree/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Robert Paciorek [bercik]"
+      ],
+      "license": "仅链接，使用前查阅上游条款",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "对照窗台、檐口和通道，检查冠幅及遮挡。"
+    },
+    {
+      "id": "nova-dormer-balcony",
+      "name": "老虎窗与阳台",
+      "category": "屋顶",
+      "form": "局部结构",
+      "tags": [
+        "坡屋顶",
+        "栏杆",
+        "天窗"
+      ],
+      "lesson": "用小坡顶打断整片屋面，栏杆与扶手形成前后层次。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/dormer-balcony/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Ulrich Röder [UR]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-dormer-balcony/source.mpd",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "比对原屋脊、窗宽与檐口挑出量。"
+    },
+    {
+      "id": "nova-faceted-ship-bow",
+      "name": "折面船首",
+      "category": "水岸",
+      "form": "局部结构",
+      "tags": [
+        "船首",
+        "折面",
+        "船体"
+      ],
+      "lesson": "对照母模型方向理解折面收尖。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/faceted-ship-bow/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Tomas Kralicek [RabbiT_CZ]"
+      ],
+      "license": "仅链接，使用前查阅上游条款",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "以水线和人仔站位核对舷高、岸高与作业空间。"
+    },
+    {
+      "id": "nova-fire-escape-railing",
+      "name": "消防梯护栏",
+      "category": "设施",
+      "form": "局部结构",
+      "tags": [
+        "栏杆",
+        "夹子",
+        "平台"
+      ],
+      "lesson": "观察杆件与夹子的连接，另核对平台支撑。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/fire-escape-railing/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Max Martin Richter [MMR1988]"
+      ],
+      "license": "仅链接，使用前查阅上游条款",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "核对人仔可达高度、平台高差和通行净宽。"
+    },
+    {
+      "id": "nova-moulded-staircase",
+      "name": "一体式楼梯",
+      "category": "设施",
+      "form": "局部结构",
+      "tags": [
+        "楼梯",
+        "开口",
+        "净高"
+      ],
+      "lesson": "从楼梯反推楼板开口与头顶净空。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/moulded-staircase/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Max Martin Richter [MMR1988]"
+      ],
+      "license": "仅链接，使用前查阅上游条款",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "核对人仔可达高度、平台高差和通行净宽。"
+    },
+    {
+      "id": "nova-shuttered-window",
+      "name": "百叶窗框",
+      "category": "立面",
+      "form": "局部结构",
+      "tags": [
+        "窗扇",
+        "窗框",
+        "开合"
+      ],
+      "lesson": "观察打开的窗扇占用多少墙面。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/shuttered-window/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Willy Tschager [Holly-Wood]"
+      ],
+      "license": "仅链接，使用前查阅上游条款",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "按原门窗宽高和层高缩放。"
+    },
+    {
+      "id": "nova-timbered-wall",
+      "name": "木构墙段",
+      "category": "立面",
+      "form": "局部结构",
+      "tags": [
+        "木梁",
+        "墙角",
+        "拱门"
+      ],
+      "lesson": "区分印刷纹理和真正承担屋顶支撑的构件。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/timbered-wall/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Stefan Frenz [smf]"
+      ],
+      "license": "仅链接，使用前查阅上游条款",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "按原门窗宽高和层高缩放。"
+    },
+    {
+      "id": "nova-truck-loading-ramp",
+      "name": "货车尾部跳板",
+      "category": "设施",
+      "form": "局部结构",
+      "tags": [
+        "装卸",
+        "坡道",
+        "轨道"
+      ],
+      "lesson": "比较双轨收纳宽度与展开长度。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/truck-loading-ramp/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Marc Giraudet [Mad_Marc]"
+      ],
+      "license": "仅链接，使用前查阅上游条款",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "核对人仔可达高度、平台高差和通行净宽。"
+    },
+    {
+      "id": "nova-10294-hull-panels",
+      "name": "大型船体甲板段",
+      "category": "水岸",
+      "form": "局部结构",
+      "tags": [
+        "船壳",
+        "侧拼",
+        "曲面"
+      ],
+      "lesson": "观察多色板件如何分段搭接成大型甲板，连接方式需结合母模型判断。",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/10294-hull-panels/s17-10294-titanic-hull/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Jens Brühl [jb70]"
+      ],
+      "license": "仅链接，使用前查阅上游条款",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "以水线和人仔站位核对舷高、岸高与作业空间。"
+    },
+    {
+      "id": "dats-building-020-baitshop",
+      "name": "渔具店",
+      "category": "水岸",
+      "form": "场景模型或部件",
+      "tags": [
+        "渔港",
+        "浮标",
+        "压缩机"
+      ],
+      "lesson": "分开查看浮标与压缩机子模型，按店面大小挑选作业道具。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/building_020_baitshop.mpd",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Brian Sauls",
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-building-020-baitshop/building_020_baitshop.mpd",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "以水线和人仔站位核对舷高、岸高与作业空间。"
+    },
+    {
+      "id": "dats-building-066-tripeakwhitehouse",
+      "name": "三山墙住宅",
+      "category": "屋顶",
+      "form": "场景模型或部件",
+      "tags": [
+        "山墙",
+        "分层",
+        "窗户"
+      ],
+      "lesson": "对照独立屋面、窗和楼层，研究连续山墙节奏。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/building_066_tripeakwhitehouse.mpd",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-building-066-tripeakwhitehouse/building_066_tripeakwhitehouse.mpd",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "比对原屋脊、窗宽与檐口挑出量。"
+    },
+    {
+      "id": "dats-building-070-bikerack",
+      "name": "自行车架",
+      "category": "街景",
+      "form": "场景模型或部件",
+      "tags": [
+        "停车",
+        "自行车"
+      ],
+      "lesson": "按车轮间距估算街边停放空间。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/building_070_bikerack.mpd",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Jacob Sparre Andersen"
+      ],
+      "license": "仅链接，使用前查阅上游条款",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "对照原场景人仔及相邻物件核对尺寸。"
+    },
+    {
+      "id": "dats-building-071-boathouse",
+      "name": "法罗群岛船屋",
+      "category": "水岸",
+      "form": "场景模型或部件",
+      "tags": [
+        "船屋",
+        "岸线",
+        "屋顶"
+      ],
+      "lesson": "比较船屋入口、坡顶和水边作业面。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/building_071_boathouse.mpd",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Jacob Sparre Andersen"
+      ],
+      "license": "仅链接，使用前查阅上游条款",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "以水线和人仔站位核对舷高、岸高与作业空间。"
+    },
+    {
+      "id": "dats-furniture-001-watercooler",
+      "name": "饮水机",
+      "category": "室内",
+      "form": "场景模型或部件",
+      "tags": [
+        "水桶",
+        "柜体"
+      ],
+      "lesson": "比较透明圆筒与方形机身宽度。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/furniture_001_watercooler.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-furniture-001-watercooler/furniture_001_watercooler.ldr",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "对照人仔坐姿、手高和室内净宽。"
+    },
+    {
+      "id": "dats-furniture-002-coffeemaker",
+      "name": "咖啡机",
+      "category": "室内",
+      "form": "场景模型或部件",
+      "tags": [
+        "跳板",
+        "圆盖"
+      ],
+      "lesson": "利用偏移板对齐圆盖与机身。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/furniture_002_coffeemaker.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-furniture-002-coffeemaker/furniture_002_coffeemaker.ldr",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "对照人仔坐姿、手高和室内净宽。"
+    },
+    {
+      "id": "dats-furniture-004-bed",
+      "name": "床铺",
+      "category": "室内",
+      "form": "场景模型或部件",
+      "tags": [
+        "床头",
+        "床面"
+      ],
+      "lesson": "对比床头的厚度与平铺床面的长度。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/furniture_004_bed.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-furniture-004-bed/furniture_004_bed.ldr",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "对照人仔坐姿、手高和室内净宽。"
+    },
+    {
+      "id": "dats-furniture-006-sofa",
+      "name": "沙发",
+      "category": "室内",
+      "form": "场景模型或部件",
+      "tags": [
+        "靠背",
+        "坐垫"
+      ],
+      "lesson": "用薄光面件收边，检查坐面与靠背的高差。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/furniture_006_sofa.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-furniture-006-sofa/furniture_006_sofa.ldr",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "对照人仔坐姿、手高和室内净宽。"
+    },
+    {
+      "id": "dats-furniture-007-stove",
+      "name": "灶台",
+      "category": "室内",
+      "form": "场景模型或部件",
+      "tags": [
+        "印刷件",
+        "厨房"
+      ],
+      "lesson": "以印刷光面件提示炉眼，缺件时可保留简洁台面。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/furniture_007_stove.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-furniture-007-stove/furniture_007_stove.ldr",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "对照人仔坐姿、手高和室内净宽。"
+    },
+    {
+      "id": "dats-furniture-008-tableandchairs",
+      "name": "餐桌椅",
+      "category": "室内",
+      "form": "场景模型或部件",
+      "tags": [
+        "桌腿",
+        "座椅"
+      ],
+      "lesson": "以圆柱桌腿和成型椅比较桌下净空。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/furniture_008_tableandchairs.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-furniture-008-tableandchairs/furniture_008_tableandchairs.ldr",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "对照人仔坐姿、手高和室内净宽。"
+    },
+    {
+      "id": "dats-furniture-011-sink2x2",
+      "name": "小洗手池",
+      "category": "室内",
+      "form": "场景模型或部件",
+      "tags": [
+        "水龙头",
+        "倒坡"
+      ],
+      "lesson": "在两格见方的台面下用倒坡收窄柜体。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/furniture_011_sink2x2.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-furniture-011-sink2x2/furniture_011_sink2x2.ldr",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "对照人仔坐姿、手高和室内净宽。"
+    },
+    {
+      "id": "dats-infrastructure-firehydrant",
+      "name": "消防栓",
+      "category": "街景",
+      "form": "场景模型或部件",
+      "tags": [
+        "圆柱",
+        "多向砖"
+      ],
+      "lesson": "多向砖安排出水口，圆柱与小圆板收顶。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/infrastructure_firehydrant.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Ryan Dennett"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-infrastructure-firehydrant/infrastructure_firehydrant.ldr",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "对照原场景人仔及相邻物件核对尺寸。"
+    },
+    {
+      "id": "dats-plant-bigtree-03",
+      "name": "拱枝大树",
+      "category": "植被",
+      "form": "场景模型或部件",
+      "tags": [
+        "拱砖",
+        "枝叶"
+      ],
+      "lesson": "用拱砖拉开枝杈间距，保留树下通道。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/plant_bigtree_03.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-plant-bigtree-03/plant_bigtree_03.ldr",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "对照窗台、檐口和通道，检查冠幅及遮挡。"
+    },
+    {
+      "id": "dats-plant-bigtree-04",
+      "name": "坡砖大树",
+      "category": "植被",
+      "form": "场景模型或部件",
+      "tags": [
+        "斜坡",
+        "树冠"
+      ],
+      "lesson": "比较各层坡砖外扩量，避免树冠轮廓过于整齐。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/plant_bigtree_04.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-plant-bigtree-04/plant_bigtree_04.ldr",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "对照窗台、檐口和通道，检查冠幅及遮挡。"
+    },
+    {
+      "id": "dats-plant-bigtree-06",
+      "name": "双树组合",
+      "category": "植被",
+      "form": "场景模型或部件",
+      "tags": [
+        "树群",
+        "错落"
+      ],
+      "lesson": "拆看两株树的子模型，比较相邻冠幅和留白。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/plant_bigtree_06.mpd",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Tim Gould"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-plant-bigtree-06/plant_bigtree_06.mpd",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "对照窗台、檐口和通道，检查冠幅及遮挡。"
+    },
+    {
+      "id": "dats-plant-cornplant-01",
+      "name": "玉米植株",
+      "category": "植被",
+      "form": "场景模型或部件",
+      "tags": [
+        "农田",
+        "草本"
+      ],
+      "lesson": "利用细茎与小圆件区分茎叶和果穗。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/plant_cornplant_01.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-plant-cornplant-01/plant_cornplant_01.ldr",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "对照窗台、檐口和通道，检查冠幅及遮挡。"
+    },
+    {
+      "id": "dats-snotroad-bridgeramp-a",
+      "name": "侧拼桥坡",
+      "category": "铺装",
+      "form": "场景模型或部件",
+      "tags": [
+        "桥梁",
+        "坡道",
+        "侧拼"
+      ],
+      "lesson": "比较砖、板和光面件组合后的坡道端部与道路标高。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/snotroad_bridgeramp_a.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath, based on designs by Mike Gallagher"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-snotroad-bridgeramp-a/snotroad_bridgeramp_a.ldr",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "核对两端标高、步幅与通道净宽。"
+    },
+    {
+      "id": "dats-vehicle-003-redfireboat",
+      "name": "红色消防艇",
+      "category": "水岸",
+      "form": "场景模型或部件",
+      "tags": [
+        "小船",
+        "船体",
+        "驾驶位"
+      ],
+      "lesson": "以舵轮定位驾驶位，观察船首到甲板的过渡。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/vehicle_003_redfireboat.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Ryan Dennett"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-vehicle-003-redfireboat/vehicle_003_redfireboat.ldr",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "以水线和人仔站位核对舷高、岸高与作业空间。"
+    },
+    {
+      "id": "dats-vehicle-004-smallshuttle",
+      "name": "小型航天飞机",
+      "category": "交通",
+      "form": "场景模型或部件",
+      "tags": [
+        "引擎",
+        "座舱"
+      ],
+      "lesson": "对照控制台和两侧镜像引擎，检查机身中央留宽。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/vehicle_004_smallshuttle.mpd",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath",
+        "MLCad"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-vehicle-004-smallshuttle/vehicle_004_smallshuttle.mpd",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "对照座舱、车道或停靠空间，先确认原型尺度。"
+    },
+    {
+      "id": "dats-vehicle-013-yellowroundmailvan-parked",
+      "name": "黄色邮车",
+      "category": "交通",
+      "form": "场景模型或部件",
+      "tags": [
+        "厢式车",
+        "停车"
+      ],
+      "lesson": "观察停放状态的车身占地与街边退距。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/vehicle_013_yellowroundmailvan_parked.mpd",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Jacob Sparre Andersen"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-vehicle-013-yellowroundmailvan-parked/vehicle_013_yellowroundmailvan_parked.mpd",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "对照座舱、车道或停靠空间，先确认原型尺度。"
+    },
+    {
+      "id": "dats-vehicle-016-redpickuptruck",
+      "name": "红色皮卡",
+      "category": "交通",
+      "form": "场景模型或部件",
+      "tags": [
+        "货斗",
+        "车身"
+      ],
+      "lesson": "用驾驶室与货斗长度分配区分载人与载货空间。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/vehicle_016_redpickuptruck.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Calvin Walton"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-vehicle-016-redpickuptruck/vehicle_016_redpickuptruck.ldr",
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "对照座舱、车道或停靠空间，先确认原型尺度。"
+    },
+    {
+      "id": "dats-vehicle-043-towercrane",
+      "name": "塔式起重机",
+      "category": "机械",
+      "form": "场景模型或部件",
+      "tags": [
+        "吊臂",
+        "工地"
+      ],
+      "lesson": "按吊臂回转范围评估作业区占地。",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/vehicle_043_towercrane.mpd",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Kevin Loch"
+      ],
+      "license": "仅链接，使用前查阅上游条款",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "未进行，需按实际库存检查连接和稳定性",
+      "scale_hint": "核对操作位和运动范围。"
+    }
+  ]
+}
