@@ -56,7 +56,9 @@ Keep **21318 Tree House** intact and turn 1,066 pieces from **10182 Café Corner
 
 [Agent instructions](AGENTS.md) · [MOC reference library (65 entries)](MOC-reference-library/README.md) · [Roadmap and limitations](ROADMAP.md)
 
-These examples use LDraw geometry and published donor inventories, not a physical count. Each case study credits the community model used in its renders and lists known limitations. Third-party files retain their own licenses. There is no repository-wide license for original content.
+These examples use LDraw geometry and published donor inventories, not a physical count. Each case study credits the community model used in its renders and lists known limitations. 
+
+The original portions of the prompt, writing, expansion designs, instructions and renders listed in [LICENSE.md](LICENSE.md) are available under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). You may share and adapt them for noncommercial purposes. When sharing, give credit, link to the source and license, and indicate changes. Third-party materials retain their own terms.
 
 Related projects: [LDraw Nova](https://github.com/anteloc/ldraw-nova), [BrickAgent](https://github.com/kulits/BrickAgent), [BrickWright](https://github.com/AvaLovelace1/brickwright), [BrickBuilderMCP](https://github.com/jonx/BrickBuilderMCP) and [LEGO from my bricks](https://github.com/elcodabra/lego-build-inventory). These are research references, not required dependencies.
 

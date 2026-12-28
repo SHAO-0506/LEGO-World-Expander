@@ -56,7 +56,9 @@
 
 [助手使用规则](AGENTS.md) · [拼搭技法参考库（65 条）](MOC-reference-library/README.zh-CN.md) · [研究计划和已知限制](ROADMAP.md)
 
-案例使用 LDraw 零件几何和公开套装库存，不代表实物清点结果。各案例页列出了渲染所用社区模型的作者、来源和已知限制。第三方文件沿用各自的许可，原创内容尚未采用全仓库统一许可。
+案例使用 LDraw 零件几何和公开套装库存，不代表实物清点结果。各案例页列出了渲染所用社区模型的作者、来源和已知限制。
+
+[使用许可](LICENSE.md)列出的原创 Prompt、文字、扩建设计、说明书及效果图中的原创部分采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)，允许署名后非商业分享与改编，分享时请注明修改并附上来源和许可链接。第三方内容沿用各自的许可。
 
 相关研究项目：[LDraw Nova](https://github.com/anteloc/ldraw-nova)、[BrickAgent](https://github.com/kulits/BrickAgent)、[BrickWright](https://github.com/AvaLovelace1/brickwright)、[BrickBuilderMCP](https://github.com/jonx/BrickBuilderMCP) 和 [LEGO from my bricks](https://github.com/elcodabra/lego-build-inventory)。这些项目供研究参考，并非必装依赖。
 
