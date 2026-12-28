@@ -16,7 +16,7 @@
 
 | V1 · 水轮工坊 | V2 · 溪流与驳岸 | V3 · 木料棚和庭院 |
 | --- | --- | --- |
-| ![初版工坊和水轮](examples/hammerbrook/v1/mill.png) | ![延伸的水道与两岸](examples/hammerbrook/v2/mill.png) | ![木料棚、工作台和餐桌](examples/hammerbrook/v3/yard.png) |
+| ![初版工坊和水轮](examples/hammerbrook/v1/mill.png) | ![延伸的水道与两岸](examples/hammerbrook/v2/mill.png) | ![V3 水轮工坊、溪流、木料棚和庭院](examples/hammerbrook/v3/mill.png) |
 | 537 件 | 718 件 | 804 件 |
 
 [对比三版设计，下载扩建模型](examples/hammerbrook/README.zh-CN.md) · [查看分步 LDraw 文件](examples/hammerbrook/v3/instructions/V3-steps.mpd)

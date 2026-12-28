@@ -16,7 +16,7 @@ The **21325 Medieval Blacksmith** stays intact. The walls and blue roofs of **31
 
 | V1 · Workshop | V2 · Stream and banks | V3 · Woodshed and yard |
 | --- | --- | --- |
-| ![First workshop and waterwheel](examples/hammerbrook/v1/mill.png) | ![Expanded watercourse and banks](examples/hammerbrook/v2/mill.png) | ![Woodshed, workbench and dining table](examples/hammerbrook/v3/yard.png) |
+| ![First workshop and waterwheel](examples/hammerbrook/v1/mill.png) | ![Expanded watercourse and banks](examples/hammerbrook/v2/mill.png) | ![V3 workshop, waterwheel, stream, woodshed and yard](examples/hammerbrook/v3/mill.png) |
 | 537 pieces | 718 pieces | 804 pieces |
 
 [Compare V1–V3 and get the models](examples/hammerbrook/README.md) · [Open the step-by-step LDraw file](examples/hammerbrook/v3/instructions/V3-steps.mpd)
