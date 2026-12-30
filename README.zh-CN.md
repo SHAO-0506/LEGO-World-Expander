@@ -2,7 +2,7 @@
 
 [English](README.md) · **简体中文**　|　[设计与拼搭 Prompt v1.1（英文）](WORLD-EXPANDER-PROMPT.md)
 
-[下载 Codex Skill](dist/lego-world-expander.zip?raw=true) · [安装与调用](#codex-skill) · [查看 Skill 源文件](skills/lego-world-expander/SKILL.md)
+[下载 Codex Skill](dist/lego-world-expander.zip?raw=true) · [安装与调用](#codex-skill) · [查看 Skill 源文件](skills/lego-world-expander/SKILL.md) · [贡献指南](CONTRIBUTING.md#简体中文) · [分享作品或建议](https://github.com/SHAO-0506/LEGO-World-Expander/issues/new/choose)
 
 保留一套喜欢的模型，拆开另一套。用手边的砖，能给它添个什么样的邻居？
 

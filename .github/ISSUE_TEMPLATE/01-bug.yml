@@ -1,0 +1,25 @@
+name: "Bug report · 问题反馈"
+description: "Report a problem with a prompt, skill, model or guide. · 反馈使用或拼搭问题。"
+title: "[Bug] "
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: "How to reproduce · 如何复现"
+      description: "Include the input or step number. Remove private details. · 请附输入内容或步骤编号，隐去个人信息。"
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: "Expected and actual results · 预期和实际结果"
+      description: "What did you expect? What happened instead? · 你期望看到什么？实际发生了什么？"
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: "Version and context · 版本与环境"
+      description: "Prompt or Skill version, set numbers, tool or screenshot. · 可附版本、套装编号、工具或截图。"
+    validations:
+      required: false

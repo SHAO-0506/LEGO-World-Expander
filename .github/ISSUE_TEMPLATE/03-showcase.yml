@@ -1,0 +1,36 @@
+name: "MOC showcase · 作品分享"
+description: "Show your own expansion or work in progress. · 分享原创扩建或拼搭中的作品。"
+title: "[MOC] "
+body:
+  - type: textarea
+    id: build
+    attributes:
+      label: "Your build · 作品介绍"
+      description: "What did you keep, reuse and add? Set numbers or loose parts are welcome. · 保留了什么、拆用了什么、增加了什么？可写套装编号或散件。"
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: "Build stage · 作品阶段"
+      options:
+        - "Concept · 构想"
+        - "Digital model · 数字模型"
+        - "Physical build in progress · 实物试拼中"
+        - "Completed physical build · 实物已搭好"
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: "Photos, links and credits · 图片、链接与署名"
+      description: "Share files you have permission to post. Credit any inspirations. · 仅上传有权分享的文件，欢迎注明灵感来源。"
+    validations:
+      required: false
+  - type: textarea
+    id: feedback
+    attributes:
+      label: "Feedback wanted · 希望交流的地方"
+      description: "Any tricky connections or layout choices? · 有哪些连接或布局想与大家讨论？"
+    validations:
+      required: false

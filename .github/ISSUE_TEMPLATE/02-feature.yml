@@ -1,0 +1,25 @@
+name: "Feature request · 功能建议"
+description: "Suggest a change to the design or building workflow. · 提出设计或拼搭流程改进建议。"
+title: "[Idea] "
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: "What are you trying to do? · 想解决什么问题？"
+      description: "Describe a situation where the current workflow falls short. · 举例说明现在用起来哪里不方便。"
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: "Desired result · 希望得到的结果"
+      description: "What would make this easier? A sample output helps. · 你希望怎样改进？可以给出输出示例。"
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: "Current workaround · 现有做法"
+      description: "How do you handle it today? · 你现在是怎么处理的？"
+    validations:
+      required: false

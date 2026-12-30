@@ -2,7 +2,7 @@
 
 **English** · [简体中文](README.zh-CN.md)　|　[Design and Build Prompt v1.1](WORLD-EXPANDER-PROMPT.md)
 
-[Download the Codex skill](dist/lego-world-expander.zip?raw=true) · [Install and use](#codex-skill) · [Skill source](skills/lego-world-expander/SKILL.md)
+[Download the Codex skill](dist/lego-world-expander.zip?raw=true) · [Install and use](#codex-skill) · [Skill source](skills/lego-world-expander/SKILL.md) · [Contribute](CONTRIBUTING.md#english) · [Share a build or idea](https://github.com/SHAO-0506/LEGO-World-Expander/issues/new/choose)
 
 Keep one set intact. Take another apart. What could you build next door?
 

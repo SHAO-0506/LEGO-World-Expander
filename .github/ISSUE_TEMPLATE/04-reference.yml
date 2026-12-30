@@ -1,0 +1,25 @@
+name: "Reference submission · 参考模型推荐"
+description: "Recommend a model or technique for the library. · 推荐值得收录的模型或技法。"
+title: "[Reference] "
+body:
+  - type: input
+    id: source
+    attributes:
+      label: "Original source · 原作链接"
+      description: "Link to the original page. A model file is unnecessary. · 请贴原始发布页链接，无需上传模型。"
+    validations:
+      required: true
+  - type: textarea
+    id: technique
+    attributes:
+      label: "What can we learn? · 值得学习的技法"
+      description: "Point to a specific part of the build or instruction step. · 说说值得参考的部位或拼搭步骤。"
+    validations:
+      required: true
+  - type: textarea
+    id: credit
+    attributes:
+      label: "Creator and license · 作者与许可"
+      description: "Include the creator and any stated reuse terms if known. · 如已知，请注明作者和原作标明的使用条件。"
+    validations:
+      required: false
