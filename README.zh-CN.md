@@ -2,6 +2,8 @@
 
 [English](README.md) · **简体中文**　|　[设计与拼搭 Prompt v1.1（英文）](WORLD-EXPANDER-PROMPT.md)
 
+[下载 Codex Skill](dist/lego-world-expander.zip?raw=true) · [安装与调用](#codex-skill) · [查看 Skill 源文件](skills/lego-world-expander/SKILL.md)
+
 保留一套喜欢的模型，拆开另一套。用手边的砖，能给它添个什么样的邻居？
 
 ## Hammerbrook · 溪谷铁锤镇
@@ -22,6 +24,19 @@
 [对比三版设计，下载扩建模型](examples/hammerbrook/README.zh-CN.md) · [查看分步 LDraw 文件](examples/hammerbrook/v3/instructions/V3-steps.mpd)
 
 > **拼搭前请注意：** 这是数字试拼版，尚未完成实物验证。窗格、水轮和屋顶请先试装，遇到阻力不要强压。
+
+## Codex Skill
+
+下载 [LEGO World Expander 安装包](dist/lego-world-expander.zip?raw=true)，将 ZIP 中的 `lego-world-expander` 文件夹放到项目的 `.agents/skills/` 下。确认入口位于 `.agents/skills/lego-world-expander/SKILL.md`。若希望在所有项目中使用，可改放到用户主目录的 `.agents/skills/` 下。选择一处安装即可。
+
+在 Codex 中输入以下示例。若列表中尚未出现这个 Skill，重启 Codex 后再试。
+
+```text
+$lego-world-expander 保留 21310 老渔具店，用一套 10297 精品酒店扩建。
+后墙要能打开。给我两个布局，说明从正面到侧面如何衔接，先别建模。
+```
+
+安装包内含完整的 v1.1 提示词和许可说明。构思方案可独立进行。模型库、零件库存和建模工具需另备，实际用件与连接仍需核验。
 
 ## 用自己的套装试一试
 

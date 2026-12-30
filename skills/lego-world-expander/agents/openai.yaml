@@ -1,0 +1,4 @@
+interface:
+  display_name: "LEGO World Expander"
+  short_description: "用手边的乐高套装和散件设计原创扩建场景，保留主体并核对用件"
+  default_prompt: "用 $lego-world-expander 保留 21325 中世纪铁匠铺，拆用一套 31120 中世纪城堡，先给我三个扩建方向。"

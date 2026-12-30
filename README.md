@@ -2,6 +2,8 @@
 
 **English** · [简体中文](README.zh-CN.md)　|　[Design and Build Prompt v1.1](WORLD-EXPANDER-PROMPT.md)
 
+[Download the Codex skill](dist/lego-world-expander.zip?raw=true) · [Install and use](#codex-skill) · [Skill source](skills/lego-world-expander/SKILL.md)
+
 Keep one set intact. Take another apart. What could you build next door?
 
 ## Hammerbrook · A waterwheel for the Medieval Blacksmith
@@ -22,6 +24,19 @@ The **21325 Medieval Blacksmith** stays intact. The walls and blue roofs of **31
 [Compare V1–V3 and get the models](examples/hammerbrook/README.md) · [Open the step-by-step LDraw file](examples/hammerbrook/v3/instructions/V3-steps.mpd)
 
 > **Before you build:** This is a digital test build. Test-fit the window grilles, wheel and roof before pressing them into place. The finished structure has not been physically verified.
+
+## Codex Skill
+
+Download the [LEGO World Expander ZIP](dist/lego-world-expander.zip?raw=true). Place the enclosed `lego-world-expander` folder in your project's `.agents/skills/` directory. Check that the entry point is `.agents/skills/lego-world-expander/SKILL.md`. For use across projects, choose `.agents/skills/` in your home directory instead. Install in just one location.
+
+Try this in Codex. If the skill does not appear in the list, restart Codex.
+
+```text
+$lego-world-expander Keep 21310 Old Fishing Store intact and use one 10297 Boutique Hotel as a donor.
+Keep the back wall operable. Give me two layouts that connect the front and side. Stop before modeling.
+```
+
+The ZIP includes the full v1.1 prompt and license notice. Concept planning works independently. Model libraries, inventories and CAD tools are separate. Actual part usage and connections still need verification.
 
 ## Try it with your own sets
 
