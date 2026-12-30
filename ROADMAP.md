@@ -4,7 +4,7 @@ The objective is to improve a reusable creative workflow, not to maximize piece 
 
 ## Current state
 
-- The [v1.0 prompt](WORLD-EXPANDER-PROMPT.md) covers scale, visual review, donor inventories and staged geometry, connection and stability checks. Each design round ends with a choice: revise the model or produce building instructions.
+- The [v1.1 prompt](WORLD-EXPANDER-PROMPT.md) covers wraparound scene composition, scale, visual review, donor inventories and staged geometry, connection and stability checks. Each design round ends with a choice: revise the model or produce building instructions.
 - [Hammerbrook](examples/hammerbrook/README.md) traces three revisions from a workshop to a furnished yard. The V3 guide is available in English and Simplified Chinese. Physical testing remains open.
 - The [reference library](MOC-reference-library/README.md) covers 65 techniques and objects in English and Chinese, with 45 source models and 20 link-only entries.
 - [Tide Bay](examples/tide-bay/README.md) documents three iterations with combined renders, editable expansions and inventory ledgers. Physical testing remains open.

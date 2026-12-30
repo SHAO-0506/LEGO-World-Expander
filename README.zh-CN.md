@@ -1,6 +1,6 @@
 # LEGO World Expander
 
-[English](README.md) · **简体中文**　|　[设计与拼搭 Prompt v1.0（英文）](WORLD-EXPANDER-PROMPT.md)
+[English](README.md) · **简体中文**　|　[设计与拼搭 Prompt v1.1（英文）](WORLD-EXPANDER-PROMPT.md)
 
 保留一套喜欢的模型，拆开另一套。用手边的砖，能给它添个什么样的邻居？
 
@@ -25,7 +25,9 @@
 
 ## 用自己的套装试一试
 
-将完整的 [v1.0 英文 Prompt](WORLD-EXPANDER-PROMPT.md) 交给 AI 助手，告诉它想保留哪套模型、哪些砖可以拆用。进入建模阶段时，照片、数字模型和库存清单都能帮上忙。
+v1.1 默认让扩建场景沿着主套组展开。比如，从门前台阶引出一条小路，绕过墙角通向侧院，让主体融入周围环境，同时留出进门的空间。
+
+将完整的 [v1.1 英文 Prompt](WORLD-EXPANDER-PROMPT.md) 交给 AI 助手，告诉它想保留哪套模型、哪些砖可以拆用。进入建模阶段时，照片、数字模型和库存清单都能帮上忙。
 
 ```text
 保留：21325 中世纪铁匠铺，主体不拆。

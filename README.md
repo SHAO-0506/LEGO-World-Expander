@@ -1,6 +1,6 @@
 # LEGO World Expander
 
-**English** · [简体中文](README.zh-CN.md)　|　[Design and Build Prompt v1.0](WORLD-EXPANDER-PROMPT.md)
+**English** · [简体中文](README.zh-CN.md)　|　[Design and Build Prompt v1.1](WORLD-EXPANDER-PROMPT.md)
 
 Keep one set intact. Take another apart. What could you build next door?
 
@@ -25,7 +25,9 @@ The **21325 Medieval Blacksmith** stays intact. The walls and blue roofs of **31
 
 ## Try it with your own sets
 
-Give the full [English prompt v1.0](WORLD-EXPANDER-PROMPT.md) to an AI assistant. Name the set to keep and the parts you can use. Photos, digital models and an inventory help when you move from ideas to a model.
+For a full scene, v1.1 starts at a feature of the original model and carries the scenery around it. A path might turn from the front steps into a side yard while leaving the entrance clear.
+
+Give the full [English prompt v1.1](WORLD-EXPANDER-PROMPT.md) to an AI assistant. Name the set to keep and the parts you can use. Photos, digital models and an inventory help when you move from ideas to a model.
 
 ```text
 Keep: 21325 Medieval Blacksmith. Leave the building intact.

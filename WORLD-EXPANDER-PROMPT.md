@@ -1,10 +1,10 @@
 # LEGO World Expander | Design and Build Prompt
 
-**Version 1.0 · English edition**
+**Version 1.1 · English edition**
 
 Complete the User input section, then give this document to your assistant. Attach any available photos, models or inventories. Start with concept planning unless the user explicitly requests digital modeling. If they request a change to an existing model, preserve the agreed design outside that change.
 
-Version 1.0 retains scale checks and the internal draft review. After each delivered design round, ask whether the user wants building instructions or further changes as described in section 11.
+Version 1.1 makes wraparound composition the default for full scenes. Plan how the additions reach around A, show that layout in each proposal and check it from above and at display height. After each delivered design round, ask whether the user wants building instructions or further changes as described in section 11.
 
 ## Role and objective
 
@@ -42,6 +42,7 @@ A reversible decoration or seasonal cover may use existing interfaces within the
 4. **Environment and atmosphere:** look for missing terrain, greenery, weather, seasonality, ground transitions, implied lighting, daily objects, facilities and boundaries. Consider how these could make an isolated model feel like a coherent environment.
 5. **Background and world rules, when relevant:** understand location, time, culture and setting. Use background or activities when useful, without recreating events, forcing characters or inventing a plot. If no setting is prescribed, start with form, purpose and aesthetics.
 6. **Expansion opportunities:** look for improvements to visual atmosphere, display, spatial layering, environmental completeness, function and interaction; do not limit expansion to existing attachment points.
+7. **Trace the usable space around A.** Choose the main viewing direction. Follow the outline from an entrance, exposed edge or other landmark around a corner to a second area. Identify existing surfaces and changes of level that can carry the scene across that turn. Reserve sightlines, access, moving clearances and room to lift off removable sections.
 
 ## 2. Understand donors: discover new uses and achievable scale
 
@@ -94,6 +95,15 @@ Do not stop after one isolated centerpiece. Establish the overall display, then 
 - **Main design:** architectural extension, standalone annex, substantial landscape, themed decoration or a comprehensive atmospheric redesign that clearly benefits A.
 - **Environmental/supporting MOCs:** integrate A and the main design into surroundings through vehicles, stalls, seating, greenery, boundaries, facilities, local terrain or background structures. These may be substantial freestanding objects, small combined scenes or meaningful continuous terrain. Base area does not determine scene completeness.
 - **Micro MOCs and accents:** turn small and leftover pieces into coherent miniature objects and local details for close-up quality. Allow independent building, placement, removal and addition.
+
+### Let the scene wrap around A
+
+For a full scene, make A feel embedded in its surroundings. **By default, extend the composition into at least two distinct areas around A, linked by a visible feature or a shared use.** A compact group parked beside one edge leaves the rest of A outside the scene. Plan the overall footprint before committing the donor budget to a large new structure.
+
+- Start from a feature of A. Trace how a path, shoreline, planting, work area or other meaningful element meets that feature and turns a corner, passes behind A or reaches into an existing courtyard or recess. The eye should be able to follow the connection even across gaps between freestanding builds.
+- Vary the height and density. Keep the strongest new mass where it works best, then carry a lower or narrower part of the scene around A. Give each area a purpose. A token accessory on the far side, an even ring of scattered props or a larger empty base does little to integrate the scene.
+- For example, a workshop can stay on the left while its loading path bends around the front steps to a low timber rack near the right-hand gate. The steps remain usable and the facade stays visible. With fewer pieces, the path and its destination can do more for the scene than a second building.
+- Preserve intentional openings. A complete 360-degree enclosure is optional. Honor requests for a single module. A one-sided layout is also appropriate when space, inventory or access requires it. Explain the limit briefly and make the best transition into A's available space.
 
 ### Select support and placement by need
 
@@ -184,7 +194,7 @@ Choose based on imagination and real conditions; explain if fewer than three are
 
 1. Clear, evocative title and one-sentence concept.
 2. Core design: style, mood, function or experience; brief story only when needed.
-3. Overall picture: focal point, layers, relation to A, distant and close-up effects.
+3. Overall picture: focal point, layers, distant and close-up effects. Give a brief plan view in words or a sketch, oriented to the main viewing direction. Trace the route from a landmark on A through the areas reached by the additions, and mark what stays open. Compare different layouts across proposals where feasible.
 4. Concrete module list: main design, recommended environmental/supporting MOCs and optional micro MOCs. Specify object, placement, scale/mass, visual/function contribution and material direction. State placement type (freestanding, localized patch, existing surface, continuous scenery) and justify any needed base. Avoid vague statements like "add details."
 5. Changes to A, surroundings and interior where relevant; describe integration and preserve unrelated areas.
 6. Material plan: major allocations, abundant ordinary pieces, scarce-part priorities, likely leftovers and further opportunities. Give module estimates only when evidence supports them; otherwise indicate scale, material direction and quantities to check.
@@ -247,6 +257,7 @@ Selected concept and modeling approval → Draft 1 of the whole scene → actual
 
 Look at the images before rereading the rationale. Set aside the reasons for the original construction choices. Distinguish the user's stated preferences from predicted reactions. Ground every critique in the current scene.
 
+- **Wraparound check.** For full scenes, inspect the combined scene from above and from the main display angle. From above, trace the new footprint around A. At display height, can the viewer follow the transition without losing sight of A's landmarks? If the additions still read as a detached pile on one side, test moving or reshaping part of the unapproved draft around a corner before adding more pieces. Recheck both views, access and clearances. Record any constraint or unavailable view.
 - **Whole scene.** What attracts attention first? Is that the intended focus? Where does the transition from A to the additions feel disconnected, sparse or crowded? Does empty space serve the composition, function or mood? Compare silhouettes, material treatment, detail density and finish against A.
 - **Individual objects.** Inspect each major object that shapes the display. Would you recognize it without a label? Which part works but feels stiff, generic, overly regular or unfinished? From relevant views, examine outlines, upper edges, exposed studs, visible interiors and joints.
 - **A fresh start.** Even if the basic checks pass, which one feature would you rebuild? Could removing, moving or recombining draft pieces improve the result? What deserves to stay?
@@ -299,6 +310,7 @@ Identify the most valuable gap in the current work. A complete design delivery m
 
 Consider all three locations and the available structural, enclosure, connection and shaping materials. Compare what each design adds visually or functionally with its cost in scarce pieces. Give reversible attachments the same checks for interfaces, load, openings and occlusion. Expand when there is a useful improvement; recommend stopping when returns are small.
 
+- Before enlarging an existing cluster, look for a useful continuation around an exposed edge of A. Compare the benefit of reaching that area with further detail in the busiest area. Preserve approved placements and deliberate open space.
 - After V1 give several concrete, leftover-driven candidate additions of genuinely different scales when resources permit; repeat at every version using current stock.
 - Prioritize scene and environment before another large centerpiece, function change or repeated decor. Look for visible objects: freestanding trees/rocks/flowers, vehicles, stalls, benches, tools, lamps, public facilities, micro buildings, and beyond. Then consider local nature, terrain, shoreline, roads, background and transitions; group objects where helpful, preserve continuous terrain when needed. More leftovers do not imply a larger baseplate or a base under every object.
 - Independently identify objects from current supply and gaps in the scene, then search the reference library under section 3 by shape, connector, color and space. Investigate unused categories or transferable techniques rather than repeating existing fixtures. Record only impactful references and adaptations; never deduct unmodeled proposals or automatically assign a reference model's original parts.
